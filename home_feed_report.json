@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T10:20:51.868791+00:00",
+  "generatedAt": "2026-11-28T09:38:33.048641+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_and_hebrew_transliteration",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v4_popular",
   "allowedArtistsCount": 288,
@@ -29,7 +29,7 @@
   "youtubeExpandErrors": 0,
   "youtubeAlbumSourceItems": 549,
   "youtubeSingleSourceItems": 899,
-  "youtubePopularSongSourceItems": 1206,
+  "youtubePopularSongSourceItems": 1210,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 5,
@@ -41,546 +41,23 @@
     "pop",
     "alternative"
   ],
-  "youtubeAlbumDrilldownReads": 0,
+  "youtubeAlbumDrilldownReads": 2,
   "youtubeAlbumDrilldownErrors": 0,
   "itunesNetworkReads": 1000,
-  "itunesCacheHits": 648,
+  "itunesCacheHits": 735,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
-  "itunesLookupsSkippedByLimit": 533,
+  "itunesLookupsSkippedByLimit": 516,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 672,
-  "itemsSkippedWeakItunesCandidate": 30,
+  "itemsSkippedNoItunesCandidate": 673,
+  "itemsSkippedWeakItunesCandidate": 29,
   "itemsSkippedMissingItunesReleaseDate": 0,
-  "itemsSkippedOldRelease": 628,
-  "itemsGeneratedBeforeDedupe": 148,
-  "itemsGeneratedAfterDedupe": 140,
+  "itemsSkippedOldRelease": 629,
+  "itemsGeneratedBeforeDedupe": 147,
+  "itemsGeneratedAfterDedupe": 139,
   "albumsGeneratedAfterDedupe": 21,
-  "singlesGeneratedAfterDedupe": 119,
+  "singlesGeneratedAfterDedupe": 118,
   "artistsWithAutoAliases": [
-    {
-      "artistName": "דודי לינקר",
-      "youtubeChannelId": "UCG6vpYRUikXKfA8raPSS3nw",
-      "autoAliases": [
-        "dudi linkr",
-        "dudi lincr",
-        "dudi lynkr",
-        "dudi lyncr",
-        "dudy linkr",
-        "dudy lincr",
-        "dudy lynkr",
-        "dudy lyncr"
-      ]
-    },
-    {
-      "artistName": "דודי פלדמן",
-      "youtubeChannelId": "UCQA6kbFsl6DVN6CLsZ40PBA",
-      "autoAliases": [
-        "dudi pldmn",
-        "dudi fldmn",
-        "dudy pldmn",
-        "dudy fldmn",
-        "dovid pldmn",
-        "dovid fldmn"
-      ]
-    },
-    {
-      "artistName": "דודי פרישמן",
-      "youtubeChannelId": "UC0XVNZsq-wV5ifjPh95NKpQ",
-      "autoAliases": [
-        "dudi prishmn",
-        "dudi prismn",
-        "dudi pryshmn",
-        "dudi prysmn",
-        "dudi frishmn",
-        "dudi frismn",
-        "dudy prishmn",
-        "dudy prismn"
-      ]
-    },
-    {
-      "artistName": "דודי קאליש",
-      "youtubeChannelId": "UCRBXWlF1sZ7QRfXspqqA-Mg",
-      "autoAliases": [
-        "dudi klish",
-        "dudi klis",
-        "dudi klysh",
-        "dudi klys",
-        "dudi clish",
-        "dudi clis",
-        "dudy klish",
-        "dudy klis"
-      ]
-    },
-    {
-      "artistName": "דניאל אהביאל",
-      "youtubeChannelId": "UCGaINBtcZaadrtcfVzcDJbA",
-      "autoAliases": [
-        "dnil",
-        "dnyl"
-      ]
-    },
-    {
-      "artistName": "דניאל זמיר",
-      "youtubeChannelId": "UCjRWwaF--TdsVmuY4EMo4zw",
-      "autoAliases": [
-        "dnil zmir",
-        "dnil zmyr",
-        "dnyl zmir",
-        "dnyl zmyr"
-      ]
-    },
-    {
-      "artistName": "היום השמיני",
-      "youtubeChannelId": "UCw1oCoEMF_o65tpDHItwwUQ",
-      "autoAliases": [
-        "hiom hshmini",
-        "hiom hshminy",
-        "hiom hshmyni",
-        "hiom hshmyny",
-        "hiom hsmini",
-        "hiom hsminy",
-        "hium hshmini",
-        "hium hshminy"
-      ]
-    },
-    {
-      "artistName": "המכביטס",
-      "youtubeChannelId": "UCEg5tmfi6WmJZRnezYLVHSg",
-      "autoAliases": [
-        "hmchbits",
-        "hmchbyts",
-        "hmchvits",
-        "hmchvyts",
-        "hmkbits",
-        "hmkbyts"
-      ]
-    },
-    {
-      "artistName": "הראל טל",
-      "youtubeChannelId": "UC-lHN5ZiysUhuU4xm6tRzpw",
-      "autoAliases": [
-        "hrl tl"
-      ]
-    },
-    {
-      "artistName": "הרשי אייזנבך",
-      "youtubeChannelId": "UCfSY83HaEOa0n_K8-6NpbcQ",
-      "autoAliases": [
-        "hrshi",
-        "hrshy",
-        "hrsi",
-        "hrsy"
-      ]
-    },
-    {
-      "artistName": "הרשי וינברגר",
-      "youtubeChannelId": "UCLQylHgxsIaMasCFKhL7A1g",
-      "autoAliases": [
-        "hrshi oynbrgr",
-        "hrshi oynvrgr",
-        "hrshi oinbrgr",
-        "hrshi oinvrgr",
-        "hrshi uynbrgr",
-        "hrshi uynvrgr",
-        "hrshy oynbrgr",
-        "hrshy oynvrgr"
-      ]
-    },
-    {
-      "artistName": "הרשי רוטנברג",
-      "youtubeChannelId": "UCOgaMO0hlvuCA8nnACAHriQ",
-      "autoAliases": [
-        "hrshi rotnbrg",
-        "hrshi rotnvrg",
-        "hrshi rutnbrg",
-        "hrshi rutnvrg",
-        "hrshi rvtnbrg",
-        "hrshi rvtnvrg",
-        "hrshy rotnbrg",
-        "hrshy rotnvrg"
-      ]
-    },
-    {
-      "artistName": "זאנוויל ויינברגר",
-      "youtubeChannelId": "UCdFDa1uKSVtD4w27Jo0E1gA",
-      "autoAliases": [
-        "znooyl oyinbrgr",
-        "znooyl oyinvrgr",
-        "znooyl oyynbrgr",
-        "znooyl oyynvrgr",
-        "znooyl oiinbrgr",
-        "znooyl oiinvrgr",
-        "znooil oyinbrgr",
-        "znooil oyinvrgr"
-      ]
-    },
-    {
-      "artistName": "זיו יחזקאל",
-      "youtubeChannelId": "UCyoi4F5uufOxh9IByNDuo5g",
-      "autoAliases": [
-        "zio ichzkl",
-        "zio ichzcl",
-        "zio ihzkl",
-        "zio ihzcl",
-        "zio ychzkl",
-        "zio ychzcl",
-        "ziu ichzkl",
-        "ziu ichzcl"
-      ]
-    },
-    {
-      "artistName": "חיים דוד ברסון",
-      "youtubeChannelId": "UCDFgB4GepvQXWyUg0TMJEaw",
-      "autoAliases": [
-        "chaim david brson",
-        "chaim david brsun",
-        "chaim david brsvn",
-        "chaim david brswn",
-        "chaim david vrson",
-        "chaim david vrsun",
-        "chaim dovid brson",
-        "chaim dovid brsun"
-      ]
-    },
-    {
-      "artistName": "חיים דוד סרצ'יק",
-      "youtubeChannelId": "UCn68TyMJCASbKN8j1uBszwA",
-      "autoAliases": [
-        "chaim david srtz ik",
-        "chaim david srtz ic",
-        "chaim david srtz yk",
-        "chaim david srtz yc",
-        "chaim david srz ik",
-        "chaim david srz ic",
-        "chaim david srz yk",
-        "chaim david srz yc"
-      ]
-    },
-    {
-      "artistName": "חיים ישראל",
-      "youtubeChannelId": "UCpFrrj714aCUQ-Pfr9E5vtA",
-      "autoAliases": [
-        "chaim yisrael",
-        "chaim israel",
-        "haim yisrael",
-        "haim israel"
-      ]
-    },
-    {
-      "artistName": "חיים פורטל",
-      "youtubeChannelId": "UCP3G80JEWp5vAEKDm1zRywA",
-      "autoAliases": [
-        "chaim portl",
-        "chaim purtl",
-        "chaim pvrtl",
-        "chaim pwrtl",
-        "chaim fortl",
-        "chaim furtl",
-        "haim portl",
-        "haim purtl"
-      ]
-    },
-    {
-      "artistName": "חיים צדיק",
-      "youtubeChannelId": "UCOAEiya14ORLB09TUMYEJzA",
-      "autoAliases": [
-        "chaim tzdik",
-        "chaim tzdic",
-        "chaim tzdyk",
-        "chaim tzdyc",
-        "chaim zdik",
-        "chaim zdic",
-        "haim tzdik",
-        "haim tzdic"
-      ]
-    },
-    {
-      "artistName": "חיים שלמה מאיעס",
-      "youtubeChannelId": "UCqZEueqIcgzbBlaOMR2xTdw",
-      "autoAliases": [
-        "chaim shlomo mis",
-        "chaim shlomo mias",
-        "chaim shlomo mys",
-        "chaim shlomo myas",
-        "chaim shloime mis",
-        "chaim shloime mias",
-        "chaim shloime mys",
-        "chaim shloime myas"
-      ]
-    },
-    {
-      "artistName": "חיליק פרנק",
-      "youtubeChannelId": "UCEMOZ4wvQARIbprCByf-ykw",
-      "autoAliases": [
-        "chilik prnk",
-        "chilik prnc",
-        "chilik frnk",
-        "chilik frnc",
-        "chilic prnk",
-        "chilic prnc",
-        "chilic frnk",
-        "chilic frnc"
-      ]
-    },
-    {
-      "artistName": "חנוך בן משה",
-      "youtubeChannelId": "UCvLb6ju7Dps00WXlD36OZFw",
-      "autoAliases": [
-        "chnoch bn moshe",
-        "chnoch vn moshe",
-        "chnok bn moshe",
-        "chnok vn moshe",
-        "chnokh bn moshe",
-        "chnokh vn moshe",
-        "chnuch bn moshe",
-        "chnuch vn moshe"
-      ]
-    },
-    {
-      "artistName": "חנן בן ארי",
-      "youtubeChannelId": "UCz4N_ARAr1VxGzXq_Xj850g",
-      "autoAliases": [
-        "chnn bn ari",
-        "chnn vn ari",
-        "hnn bn ari",
-        "hnn vn ari"
-      ]
-    },
-    {
-      "artistName": "טל ועקנין",
-      "youtubeChannelId": "UCGgyx4Qm9_UB8URmvU6Ynfg",
-      "autoAliases": [
-        "tl oknin",
-        "tl oknyn",
-        "tl ocnin",
-        "tl ocnyn",
-        "tl oaknin",
-        "tl oaknyn"
-      ]
-    },
-    {
-      "artistName": "יאיר אלייצור",
-      "youtubeChannelId": "UC23eX6d6juE2YT0aa7nL97A",
-      "autoAliases": [
-        "iir",
-        "iyr",
-        "yir",
-        "yyr"
-      ]
-    },
-    {
-      "artistName": "יאיר כלב",
-      "youtubeChannelId": "UCV8IIInfAH2Vkfm4gdDYlEQ",
-      "autoAliases": [
-        "iir chlb",
-        "iir chlv",
-        "iir klb",
-        "iir klv",
-        "iir khlb",
-        "iir khlv",
-        "iyr chlb",
-        "iyr chlv"
-      ]
-    },
-    {
-      "artistName": "יהודה גלאנץ",
-      "youtubeChannelId": "UCOaMeJT5ftPBFLF1S9PMeJw",
-      "autoAliases": [
-        "yehuda glntz",
-        "yehuda glnz",
-        "judah glntz",
-        "judah glnz"
-      ]
-    },
-    {
-      "artistName": "יהודה גרין",
-      "youtubeChannelId": "UC6s2xUPyMS4ZbPBALr9MmcQ",
-      "autoAliases": [
-        "yehuda grin",
-        "yehuda gryn",
-        "judah grin",
-        "judah gryn"
-      ]
-    },
-    {
-      "artistName": "יהודה פליישמן",
-      "youtubeChannelId": "UCl9LqAGv2Jwwih-1Ry5CTsg",
-      "autoAliases": [
-        "yehuda pleishmn",
-        "yehuda pleismn",
-        "yehuda pleyshmn",
-        "yehuda pleysmn",
-        "yehuda plaishmn",
-        "yehuda plaismn",
-        "judah pleishmn",
-        "judah pleismn"
-      ]
-    },
-    {
-      "artistName": "יואלי גרינפלד",
-      "youtubeChannelId": "UCSL3dOfqU4_o7mtH6GdfxkA",
-      "autoAliases": [
-        "ioli grinpld",
-        "ioli grinfld",
-        "ioli grynpld",
-        "ioli grynfld",
-        "ioly grinpld",
-        "ioly grinfld",
-        "ioly grynpld",
-        "ioly grynfld"
-      ]
-    },
-    {
-      "artistName": "יואלי דיקמן",
-      "youtubeChannelId": "UCzfJYCFmO-B4VYzCGRU6e9Q",
-      "autoAliases": [
-        "ioli dikmn",
-        "ioli dicmn",
-        "ioli dykmn",
-        "ioli dycmn",
-        "ioly dikmn",
-        "ioly dicmn",
-        "ioly dykmn",
-        "ioly dycmn"
-      ]
-    },
-    {
-      "artistName": "יואלי קליין",
-      "youtubeChannelId": "UCXjUzmNpXKsKZtfDgyHc-_w",
-      "autoAliases": [
-        "ioli klein",
-        "ioli kleyn",
-        "ioli klain",
-        "ioli klayn",
-        "ioli klyn",
-        "ioli klin",
-        "ioly klein",
-        "ioly kleyn"
-      ]
-    },
-    {
-      "artistName": "יואלי שטיינברג",
-      "youtubeChannelId": "UCb9ed8F9w8AWxS96mfUKb5g",
-      "autoAliases": [
-        "ioli shteinbrg",
-        "ioli shteinvrg",
-        "ioli shteynbrg",
-        "ioli shteynvrg",
-        "ioli shtainbrg",
-        "ioli shtainvrg",
-        "ioly shteinbrg",
-        "ioly shteinvrg"
-      ]
-    },
-    {
-      "artistName": "יובל טייב",
-      "youtubeChannelId": "UCJ9MOj5CuA0gaehrxG5usMw",
-      "autoAliases": [
-        "iobl teib",
-        "iobl teiv",
-        "iobl teyb",
-        "iobl teyv",
-        "iobl taib",
-        "iobl taiv",
-        "iovl teib",
-        "iovl teiv"
-      ]
-    },
-    {
-      "artistName": "יוחנן אורי",
-      "youtubeChannelId": "UC8YSUssuDsfn0ABjB9Iv_yA",
-      "autoAliases": [
-        "iochnn ori",
-        "iochnn ory",
-        "iochnn uri",
-        "iochnn ury",
-        "iochnn auri",
-        "iochnn aury",
-        "iohnn ori",
-        "iohnn ory"
-      ]
-    },
-    {
-      "artistName": "יומי לואי",
-      "youtubeChannelId": "UCJpfmMsU99sd21Z1ff7WJFw",
-      "autoAliases": [
-        "iomi loi",
-        "iomi loy",
-        "iomi lui",
-        "iomi luy",
-        "iomi lvi",
-        "iomi lvy",
-        "iomy loi",
-        "iomy loy"
-      ]
-    },
-    {
-      "artistName": "יוני אליאב",
-      "youtubeChannelId": "UC-GfYOy3knA_Lz-k_kidrOA",
-      "autoAliases": [
-        "ioni",
-        "iony",
-        "iuni",
-        "iuny",
-        "ivni",
-        "ivny"
-      ]
-    },
-    {
-      "artistName": "יוני זי",
-      "youtubeChannelId": "UCkZ8Hbvfbzax0r-t7tQ9YLg",
-      "autoAliases": [
-        "ioni zi",
-        "ioni zy",
-        "iony zi",
-        "iony zy",
-        "iuni zi",
-        "iuni zy",
-        "iuny zi",
-        "iuny zy"
-      ]
-    },
-    {
-      "artistName": "יוני שלמה",
-      "youtubeChannelId": "UC3Nan6zDpzLpKRSQ3KkcjzQ",
-      "autoAliases": [
-        "ioni shlomo",
-        "ioni shloime",
-        "ioni solomon",
-        "iony shlomo",
-        "iony shloime",
-        "iony solomon",
-        "iuni shlomo",
-        "iuni shloime"
-      ]
-    },
-    {
-      "artistName": "יונתן רזאל",
-      "youtubeChannelId": "UCIs-s_nxV5WKupy0gEGZiXw",
-      "autoAliases": [
-        "iontn rzl",
-        "ionsn rzl",
-        "iuntn rzl",
-        "iunsn rzl",
-        "ivntn rzl",
-        "ivnsn rzl"
-      ]
-    },
-    {
-      "artistName": "יונתן שוורץ",
-      "youtubeChannelId": "UC8QdnhyXXB8Y6FHQTvtDuRQ",
-      "autoAliases": [
-        "iontn shoortz",
-        "iontn shoorz",
-        "iontn shourtz",
-        "iontn shourz",
-        "iontn shovrtz",
-        "iontn shovrz",
-        "ionsn shoortz",
-        "ionsn shoorz"
-      ]
-    },
     {
       "artistName": "יונתן שינפלד",
       "youtubeChannelId": "UCxBkd0HGpsMSxBDMTPHINdQ",
@@ -3240,67 +2717,73 @@
         "dovid prlmn",
         "dovid frlmn"
       ]
-    }
-  ],
-  "autoAliasExamples": [
+    },
     {
       "artistName": "דודי לינקר",
-      "aliasesUsed": [
-        "דודי לינקר",
-        "Uncle Linker",
+      "youtubeChannelId": "UCG6vpYRUikXKfA8raPSS3nw",
+      "autoAliases": [
         "dudi linkr",
         "dudi lincr",
         "dudi lynkr",
-        "dudi lyncr"
+        "dudi lyncr",
+        "dudy linkr",
+        "dudy lincr",
+        "dudy lynkr",
+        "dudy lyncr"
       ]
     },
     {
       "artistName": "דודי פלדמן",
-      "aliasesUsed": [
-        "דודי פלדמן",
-        "Dodi Feldman",
+      "youtubeChannelId": "UCQA6kbFsl6DVN6CLsZ40PBA",
+      "autoAliases": [
         "dudi pldmn",
         "dudi fldmn",
         "dudy pldmn",
-        "dudy fldmn"
+        "dudy fldmn",
+        "dovid pldmn",
+        "dovid fldmn"
       ]
     },
     {
       "artistName": "דודי פרישמן",
-      "aliasesUsed": [
-        "דודי פרישמן",
-        "Dodi Frishman",
+      "youtubeChannelId": "UC0XVNZsq-wV5ifjPh95NKpQ",
+      "autoAliases": [
         "dudi prishmn",
         "dudi prismn",
         "dudi pryshmn",
-        "dudi prysmn"
+        "dudi prysmn",
+        "dudi frishmn",
+        "dudi frismn",
+        "dudy prishmn",
+        "dudy prismn"
       ]
     },
     {
       "artistName": "דודי קאליש",
-      "aliasesUsed": [
-        "דודי קאליש",
-        "Uncle Kalish",
+      "youtubeChannelId": "UCRBXWlF1sZ7QRfXspqqA-Mg",
+      "autoAliases": [
         "dudi klish",
         "dudi klis",
         "dudi klysh",
-        "dudi klys"
+        "dudi klys",
+        "dudi clish",
+        "dudi clis",
+        "dudy klish",
+        "dudy klis"
       ]
     },
     {
       "artistName": "דניאל אהביאל",
-      "aliasesUsed": [
-        "דניאל אהביאל",
-        "Daniel Ahbiel",
+      "youtubeChannelId": "UCGaINBtcZaadrtcfVzcDJbA",
+      "autoAliases": [
         "dnil",
         "dnyl"
       ]
     },
     {
       "artistName": "דניאל זמיר",
-      "aliasesUsed": [
-        "דניאל זמיר",
-        "Daniel Zamir",
+      "youtubeChannelId": "UCjRWwaF--TdsVmuY4EMo4zw",
+      "autoAliases": [
         "dnil zmir",
         "dnil zmyr",
         "dnyl zmir",
@@ -3309,39 +2792,41 @@
     },
     {
       "artistName": "היום השמיני",
-      "aliasesUsed": [
-        "היום השמיני",
-        "the eighth day",
+      "youtubeChannelId": "UCw1oCoEMF_o65tpDHItwwUQ",
+      "autoAliases": [
         "hiom hshmini",
         "hiom hshminy",
         "hiom hshmyni",
-        "hiom hshmyny"
+        "hiom hshmyny",
+        "hiom hsmini",
+        "hiom hsminy",
+        "hium hshmini",
+        "hium hshminy"
       ]
     },
     {
       "artistName": "המכביטס",
-      "aliasesUsed": [
-        "המכביטס",
-        "The Maccabees",
+      "youtubeChannelId": "UCEg5tmfi6WmJZRnezYLVHSg",
+      "autoAliases": [
         "hmchbits",
         "hmchbyts",
         "hmchvits",
-        "hmchvyts"
+        "hmchvyts",
+        "hmkbits",
+        "hmkbyts"
       ]
     },
     {
       "artistName": "הראל טל",
-      "aliasesUsed": [
-        "הראל טל",
-        "Harel Tel",
+      "youtubeChannelId": "UC-lHN5ZiysUhuU4xm6tRzpw",
+      "autoAliases": [
         "hrl tl"
       ]
     },
     {
       "artistName": "הרשי אייזנבך",
-      "aliasesUsed": [
-        "הרשי אייזנבך",
-        "Hershey Eisenbach",
+      "youtubeChannelId": "UCfSY83HaEOa0n_K8-6NpbcQ",
+      "autoAliases": [
         "hrshi",
         "hrshy",
         "hrsi",
@@ -3350,75 +2835,92 @@
     },
     {
       "artistName": "הרשי וינברגר",
-      "aliasesUsed": [
-        "הרשי וינברגר",
-        "Hershey Weinberger",
+      "youtubeChannelId": "UCLQylHgxsIaMasCFKhL7A1g",
+      "autoAliases": [
         "hrshi oynbrgr",
         "hrshi oynvrgr",
         "hrshi oinbrgr",
-        "hrshi oinvrgr"
+        "hrshi oinvrgr",
+        "hrshi uynbrgr",
+        "hrshi uynvrgr",
+        "hrshy oynbrgr",
+        "hrshy oynvrgr"
       ]
     },
     {
       "artistName": "הרשי רוטנברג",
-      "aliasesUsed": [
-        "הרשי רוטנברג",
-        "Hershey Rotenberg",
+      "youtubeChannelId": "UCOgaMO0hlvuCA8nnACAHriQ",
+      "autoAliases": [
         "hrshi rotnbrg",
         "hrshi rotnvrg",
         "hrshi rutnbrg",
-        "hrshi rutnvrg"
+        "hrshi rutnvrg",
+        "hrshi rvtnbrg",
+        "hrshi rvtnvrg",
+        "hrshy rotnbrg",
+        "hrshy rotnvrg"
       ]
     },
     {
       "artistName": "זאנוויל ויינברגר",
-      "aliasesUsed": [
-        "זאנוויל ויינברגר",
-        "Zanville Weinberger",
+      "youtubeChannelId": "UCdFDa1uKSVtD4w27Jo0E1gA",
+      "autoAliases": [
         "znooyl oyinbrgr",
         "znooyl oyinvrgr",
         "znooyl oyynbrgr",
-        "znooyl oyynvrgr"
+        "znooyl oyynvrgr",
+        "znooyl oiinbrgr",
+        "znooyl oiinvrgr",
+        "znooil oyinbrgr",
+        "znooil oyinvrgr"
       ]
     },
     {
       "artistName": "זיו יחזקאל",
-      "aliasesUsed": [
-        "זיו יחזקאל",
-        "Ziv Yehezkel",
+      "youtubeChannelId": "UCyoi4F5uufOxh9IByNDuo5g",
+      "autoAliases": [
         "zio ichzkl",
         "zio ichzcl",
         "zio ihzkl",
-        "zio ihzcl"
+        "zio ihzcl",
+        "zio ychzkl",
+        "zio ychzcl",
+        "ziu ichzkl",
+        "ziu ichzcl"
       ]
     },
     {
       "artistName": "חיים דוד ברסון",
-      "aliasesUsed": [
-        "חיים דוד ברסון",
-        "Haim David Barson",
+      "youtubeChannelId": "UCDFgB4GepvQXWyUg0TMJEaw",
+      "autoAliases": [
         "chaim david brson",
         "chaim david brsun",
         "chaim david brsvn",
-        "chaim david brswn"
+        "chaim david brswn",
+        "chaim david vrson",
+        "chaim david vrsun",
+        "chaim dovid brson",
+        "chaim dovid brsun"
       ]
     },
     {
       "artistName": "חיים דוד סרצ'יק",
-      "aliasesUsed": [
-        "חיים דוד סרצ'יק",
-        "Haim David Sarachik",
+      "youtubeChannelId": "UCn68TyMJCASbKN8j1uBszwA",
+      "autoAliases": [
         "chaim david srtz ik",
         "chaim david srtz ic",
         "chaim david srtz yk",
-        "chaim david srtz yc"
+        "chaim david srtz yc",
+        "chaim david srz ik",
+        "chaim david srz ic",
+        "chaim david srz yk",
+        "chaim david srz yc"
       ]
     },
     {
       "artistName": "חיים ישראל",
-      "aliasesUsed": [
-        "חיים ישראל",
-        "Haim Israel",
+      "youtubeChannelId": "UCpFrrj714aCUQ-Pfr9E5vtA",
+      "autoAliases": [
         "chaim yisrael",
         "chaim israel",
         "haim yisrael",
@@ -3427,35 +2929,536 @@
     },
     {
       "artistName": "חיים פורטל",
-      "aliasesUsed": [
-        "חיים פורטל",
-        "Haim Portal",
+      "youtubeChannelId": "UCP3G80JEWp5vAEKDm1zRywA",
+      "autoAliases": [
         "chaim portl",
         "chaim purtl",
         "chaim pvrtl",
-        "chaim pwrtl"
+        "chaim pwrtl",
+        "chaim fortl",
+        "chaim furtl",
+        "haim portl",
+        "haim purtl"
       ]
     },
     {
       "artistName": "חיים צדיק",
-      "aliasesUsed": [
-        "חיים צדיק",
-        "Chaim Tsaddik",
+      "youtubeChannelId": "UCOAEiya14ORLB09TUMYEJzA",
+      "autoAliases": [
         "chaim tzdik",
         "chaim tzdic",
         "chaim tzdyk",
-        "chaim tzdyc"
+        "chaim tzdyc",
+        "chaim zdik",
+        "chaim zdic",
+        "haim tzdik",
+        "haim tzdic"
       ]
     },
     {
       "artistName": "חיים שלמה מאיעס",
-      "aliasesUsed": [
-        "חיים שלמה מאיעס",
-        "Haim Shlomo is boring",
+      "youtubeChannelId": "UCqZEueqIcgzbBlaOMR2xTdw",
+      "autoAliases": [
         "chaim shlomo mis",
         "chaim shlomo mias",
         "chaim shlomo mys",
-        "chaim shlomo myas"
+        "chaim shlomo myas",
+        "chaim shloime mis",
+        "chaim shloime mias",
+        "chaim shloime mys",
+        "chaim shloime myas"
+      ]
+    },
+    {
+      "artistName": "חיליק פרנק",
+      "youtubeChannelId": "UCEMOZ4wvQARIbprCByf-ykw",
+      "autoAliases": [
+        "chilik prnk",
+        "chilik prnc",
+        "chilik frnk",
+        "chilik frnc",
+        "chilic prnk",
+        "chilic prnc",
+        "chilic frnk",
+        "chilic frnc"
+      ]
+    },
+    {
+      "artistName": "חנוך בן משה",
+      "youtubeChannelId": "UCvLb6ju7Dps00WXlD36OZFw",
+      "autoAliases": [
+        "chnoch bn moshe",
+        "chnoch vn moshe",
+        "chnok bn moshe",
+        "chnok vn moshe",
+        "chnokh bn moshe",
+        "chnokh vn moshe",
+        "chnuch bn moshe",
+        "chnuch vn moshe"
+      ]
+    },
+    {
+      "artistName": "חנן בן ארי",
+      "youtubeChannelId": "UCz4N_ARAr1VxGzXq_Xj850g",
+      "autoAliases": [
+        "chnn bn ari",
+        "chnn vn ari",
+        "hnn bn ari",
+        "hnn vn ari"
+      ]
+    },
+    {
+      "artistName": "טל ועקנין",
+      "youtubeChannelId": "UCGgyx4Qm9_UB8URmvU6Ynfg",
+      "autoAliases": [
+        "tl oknin",
+        "tl oknyn",
+        "tl ocnin",
+        "tl ocnyn",
+        "tl oaknin",
+        "tl oaknyn"
+      ]
+    },
+    {
+      "artistName": "יאיר אלייצור",
+      "youtubeChannelId": "UC23eX6d6juE2YT0aa7nL97A",
+      "autoAliases": [
+        "iir",
+        "iyr",
+        "yir",
+        "yyr"
+      ]
+    },
+    {
+      "artistName": "יאיר כלב",
+      "youtubeChannelId": "UCV8IIInfAH2Vkfm4gdDYlEQ",
+      "autoAliases": [
+        "iir chlb",
+        "iir chlv",
+        "iir klb",
+        "iir klv",
+        "iir khlb",
+        "iir khlv",
+        "iyr chlb",
+        "iyr chlv"
+      ]
+    },
+    {
+      "artistName": "יהודה גלאנץ",
+      "youtubeChannelId": "UCOaMeJT5ftPBFLF1S9PMeJw",
+      "autoAliases": [
+        "yehuda glntz",
+        "yehuda glnz",
+        "judah glntz",
+        "judah glnz"
+      ]
+    },
+    {
+      "artistName": "יהודה גרין",
+      "youtubeChannelId": "UC6s2xUPyMS4ZbPBALr9MmcQ",
+      "autoAliases": [
+        "yehuda grin",
+        "yehuda gryn",
+        "judah grin",
+        "judah gryn"
+      ]
+    },
+    {
+      "artistName": "יהודה פליישמן",
+      "youtubeChannelId": "UCl9LqAGv2Jwwih-1Ry5CTsg",
+      "autoAliases": [
+        "yehuda pleishmn",
+        "yehuda pleismn",
+        "yehuda pleyshmn",
+        "yehuda pleysmn",
+        "yehuda plaishmn",
+        "yehuda plaismn",
+        "judah pleishmn",
+        "judah pleismn"
+      ]
+    },
+    {
+      "artistName": "יואלי גרינפלד",
+      "youtubeChannelId": "UCSL3dOfqU4_o7mtH6GdfxkA",
+      "autoAliases": [
+        "ioli grinpld",
+        "ioli grinfld",
+        "ioli grynpld",
+        "ioli grynfld",
+        "ioly grinpld",
+        "ioly grinfld",
+        "ioly grynpld",
+        "ioly grynfld"
+      ]
+    },
+    {
+      "artistName": "יואלי דיקמן",
+      "youtubeChannelId": "UCzfJYCFmO-B4VYzCGRU6e9Q",
+      "autoAliases": [
+        "ioli dikmn",
+        "ioli dicmn",
+        "ioli dykmn",
+        "ioli dycmn",
+        "ioly dikmn",
+        "ioly dicmn",
+        "ioly dykmn",
+        "ioly dycmn"
+      ]
+    },
+    {
+      "artistName": "יואלי קליין",
+      "youtubeChannelId": "UCXjUzmNpXKsKZtfDgyHc-_w",
+      "autoAliases": [
+        "ioli klein",
+        "ioli kleyn",
+        "ioli klain",
+        "ioli klayn",
+        "ioli klyn",
+        "ioli klin",
+        "ioly klein",
+        "ioly kleyn"
+      ]
+    },
+    {
+      "artistName": "יואלי שטיינברג",
+      "youtubeChannelId": "UCb9ed8F9w8AWxS96mfUKb5g",
+      "autoAliases": [
+        "ioli shteinbrg",
+        "ioli shteinvrg",
+        "ioli shteynbrg",
+        "ioli shteynvrg",
+        "ioli shtainbrg",
+        "ioli shtainvrg",
+        "ioly shteinbrg",
+        "ioly shteinvrg"
+      ]
+    },
+    {
+      "artistName": "יובל טייב",
+      "youtubeChannelId": "UCJ9MOj5CuA0gaehrxG5usMw",
+      "autoAliases": [
+        "iobl teib",
+        "iobl teiv",
+        "iobl teyb",
+        "iobl teyv",
+        "iobl taib",
+        "iobl taiv",
+        "iovl teib",
+        "iovl teiv"
+      ]
+    },
+    {
+      "artistName": "יוחנן אורי",
+      "youtubeChannelId": "UC8YSUssuDsfn0ABjB9Iv_yA",
+      "autoAliases": [
+        "iochnn ori",
+        "iochnn ory",
+        "iochnn uri",
+        "iochnn ury",
+        "iochnn auri",
+        "iochnn aury",
+        "iohnn ori",
+        "iohnn ory"
+      ]
+    },
+    {
+      "artistName": "יומי לואי",
+      "youtubeChannelId": "UCJpfmMsU99sd21Z1ff7WJFw",
+      "autoAliases": [
+        "iomi loi",
+        "iomi loy",
+        "iomi lui",
+        "iomi luy",
+        "iomi lvi",
+        "iomi lvy",
+        "iomy loi",
+        "iomy loy"
+      ]
+    },
+    {
+      "artistName": "יוני אליאב",
+      "youtubeChannelId": "UC-GfYOy3knA_Lz-k_kidrOA",
+      "autoAliases": [
+        "ioni",
+        "iony",
+        "iuni",
+        "iuny",
+        "ivni",
+        "ivny"
+      ]
+    },
+    {
+      "artistName": "יוני זי",
+      "youtubeChannelId": "UCkZ8Hbvfbzax0r-t7tQ9YLg",
+      "autoAliases": [
+        "ioni zi",
+        "ioni zy",
+        "iony zi",
+        "iony zy",
+        "iuni zi",
+        "iuni zy",
+        "iuny zi",
+        "iuny zy"
+      ]
+    },
+    {
+      "artistName": "יוני שלמה",
+      "youtubeChannelId": "UC3Nan6zDpzLpKRSQ3KkcjzQ",
+      "autoAliases": [
+        "ioni shlomo",
+        "ioni shloime",
+        "ioni solomon",
+        "iony shlomo",
+        "iony shloime",
+        "iony solomon",
+        "iuni shlomo",
+        "iuni shloime"
+      ]
+    },
+    {
+      "artistName": "יונתן רזאל",
+      "youtubeChannelId": "UCIs-s_nxV5WKupy0gEGZiXw",
+      "autoAliases": [
+        "iontn rzl",
+        "ionsn rzl",
+        "iuntn rzl",
+        "iunsn rzl",
+        "ivntn rzl",
+        "ivnsn rzl"
+      ]
+    },
+    {
+      "artistName": "יונתן שוורץ",
+      "youtubeChannelId": "UC8QdnhyXXB8Y6FHQTvtDuRQ",
+      "autoAliases": [
+        "iontn shoortz",
+        "iontn shoorz",
+        "iontn shourtz",
+        "iontn shourz",
+        "iontn shovrtz",
+        "iontn shovrz",
+        "ionsn shoortz",
+        "ionsn shoorz"
+      ]
+    }
+  ],
+  "autoAliasExamples": [
+    {
+      "artistName": "יונתן שינפלד",
+      "aliasesUsed": [
+        "יונתן שינפלד",
+        "Jonathan Scheinfeld",
+        "iontn shinpld",
+        "iontn shinfld",
+        "iontn shynpld",
+        "iontn shynfld"
+      ]
+    },
+    {
+      "artistName": "יוסי גרין",
+      "aliasesUsed": [
+        "יוסי גרין",
+        "Yossi Green",
+        "yossi grin",
+        "yossi gryn",
+        "yosef grin",
+        "yosef gryn"
+      ]
+    },
+    {
+      "artistName": "יוסי פיאמנטה",
+      "aliasesUsed": [
+        "יוסי פיאמנטה",
+        "Yossi Piamante",
+        "yossi pimnth",
+        "yossi pimnt",
+        "yossi pymnth",
+        "yossi pymnt"
+      ]
+    },
+    {
+      "artistName": "יוסי קוגלר",
+      "aliasesUsed": [
+        "יוסי קוגלר",
+        "Yossi Kugler",
+        "yossi koglr",
+        "yossi kuglr",
+        "yossi kvglr",
+        "yossi kwglr"
+      ]
+    },
+    {
+      "artistName": "יוסף חיים שוואקי",
+      "aliasesUsed": [
+        "יוסף חיים שוואקי",
+        "Yosef Haim Shawaki",
+        "yosef chaim shooki",
+        "yosef chaim shooky",
+        "yosef chaim shooci",
+        "yosef chaim shoocy"
+      ]
+    },
+    {
+      "artistName": "יוסף משה כהנא",
+      "aliasesUsed": [
+        "יוסף משה כהנא",
+        "Yosef Moshe Kahana",
+        "yosef moshe chhn",
+        "yosef moshe chn",
+        "yosef moshe khn",
+        "yosef moshe kn"
+      ]
+    },
+    {
+      "artistName": "יוסף נטיב",
+      "aliasesUsed": [
+        "יוסף נטיב",
+        "Yosef Nativ",
+        "yosef ntib",
+        "yosef ntiv",
+        "yosef ntyb",
+        "yosef ntyv"
+      ]
+    },
+    {
+      "artistName": "יוסף קרדונר",
+      "aliasesUsed": [
+        "יוסף קרדונר",
+        "Yosef Kardoner",
+        "yosef krdonr",
+        "yosef krdunr",
+        "yosef krdvnr",
+        "yosef krdwnr"
+      ]
+    },
+    {
+      "artistName": "יוסף רוזנבלט",
+      "aliasesUsed": [
+        "יוסף רוזנבלט",
+        "Joseph Rosenblatt",
+        "yosef roznblt",
+        "yosef roznvlt",
+        "yosef ruznblt",
+        "yosef ruznvlt"
+      ]
+    },
+    {
+      "artistName": "יחיאל ליכטיגר",
+      "aliasesUsed": [
+        "יחיאל ליכטיגר",
+        "Yehiel Lichtiger",
+        "ichil lichtigr",
+        "ichil lichtygr",
+        "ichil liktigr",
+        "ichil liktygr"
+      ]
+    },
+    {
+      "artistName": "יחיאל נהרי",
+      "aliasesUsed": [
+        "יחיאל נהרי",
+        "Yehiel Nahari",
+        "ichil nhri",
+        "ichil nhry",
+        "ichil nri",
+        "ichil nry"
+      ]
+    },
+    {
+      "artistName": "יידל ורדיגר",
+      "aliasesUsed": [
+        "יידל ורדיגר",
+        "Idle and Verdiger",
+        "eidl ordigr",
+        "eidl ordygr",
+        "eidl urdigr",
+        "eidl urdygr"
+      ]
+    },
+    {
+      "artistName": "ייטב דאלי",
+      "aliasesUsed": [
+        "ייטב דאלי",
+        "eitb dli",
+        "eitb dly",
+        "eitv dli",
+        "eitv dly",
+        "eytb dli"
+      ]
+    },
+    {
+      "artistName": "יענקי היל",
+      "aliasesUsed": [
+        "יענקי היל",
+        "Yankee Hill",
+        "inki hil",
+        "inki hyl",
+        "inky hil",
+        "inky hyl"
+      ]
+    },
+    {
+      "artistName": "יצחק מאיר",
+      "aliasesUsed": [
+        "יצחק מאיר",
+        "Yitzhak Meir",
+        "yitzchak meir",
+        "yitzchak meyer",
+        "itzhak meir",
+        "itzhak meyer"
+      ]
+    },
+    {
+      "artistName": "יצחק מאיר הלפגוט",
+      "aliasesUsed": [
+        "יצחק מאיר הלפגוט",
+        "Yitzhak Meir Halfagot",
+        "yitzchak meir hlpgot",
+        "yitzchak meir hlpgut",
+        "yitzchak meir hlpgvt",
+        "yitzchak meir hlpgwt"
+      ]
+    },
+    {
+      "artistName": "יצי ספינר",
+      "aliasesUsed": [
+        "יצי ספינר",
+        "Yitzy Spinner",
+        "itzi spinr",
+        "itzi spynr",
+        "itzi sfinr",
+        "itzi sfynr"
+      ]
+    },
+    {
+      "artistName": "ישי לפידות",
+      "aliasesUsed": [
+        "ישי לפידות",
+        "Yeshi torches",
+        "ishay lpidot",
+        "ishay lpidos",
+        "ishay lpidut",
+        "ishay lpidus"
+      ]
+    },
+    {
+      "artistName": "ישי ריבו",
+      "aliasesUsed": [
+        "ישי ריבו",
+        "Hashi Rivo",
+        "ishay ribo",
+        "ishay ribu",
+        "ishay ribv",
+        "ishay ribw"
+      ]
+    },
+    {
+      "artistName": "ישראל אדלסון",
+      "aliasesUsed": [
+        "ישראל אדלסון",
+        "Israel Adelson",
+        "yisrael",
+        "israel"
       ]
     }
   ],
@@ -3659,54 +3662,28 @@
       }
     },
     {
-      "artistName": "יהודה גרין",
-      "artistChannelId": "UC6s2xUPyMS4ZbPBALr9MmcQ",
+      "artistName": "מנדי וולד",
+      "artistChannelId": "UCqYGK7-bY_nvTHfJsjFggOQ",
       "aliasesUsed": [
-        "יהודה גרין",
-        "Yehuda Green",
-        "yehuda grin",
-        "yehuda gryn",
-        "judah grin",
-        "judah gryn"
+        "מנדי וולד",
+        "Mandy Wald",
+        "mndi oold",
+        "mndi ould",
+        "mndi ovld",
+        "mndi owld"
       ],
-      "title": "Land of Your Soul",
+      "title": "L'chaim!",
       "expectedType": "ALBUM",
-      "bestScore": 41,
+      "bestScore": 6,
       "details": {
         "titleScore": 0,
-        "artistScore": 35,
-        "artistGatePassed": true,
-        "titleGatePassed": false,
-        "candidateTitle": "והשב כהנים",
-        "candidateArtist": "Yehuda Green",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "יוני זי",
-      "artistChannelId": "UCkZ8Hbvfbzax0r-t7tQ9YLg",
-      "aliasesUsed": [
-        "יוני זי",
-        "Yoni Z",
-        "ioni zi",
-        "ioni zy",
-        "iony zi",
-        "iony zy"
-      ],
-      "title": "Within Your Walls 2.0",
-      "expectedType": "SINGLE",
-      "bestScore": 66,
-      "details": {
-        "titleScore": 60,
         "artistScore": 0,
         "artistGatePassed": false,
-        "titleGatePassed": true,
-        "candidateTitle": "Within Your Walls 2.0 (feat. Yoni Z) - Single",
-        "candidateArtist": "Aryeh Kunstler",
-        "wrapperType": "track",
-        "kind": "song",
+        "titleGatePassed": false,
+        "candidateTitle": "Tusk (Remastered)",
+        "candidateArtist": "Fleetwood Mac",
+        "wrapperType": "collection",
+        "kind": null,
         "rapidfuzzEnabled": true
       }
     },
@@ -3755,8 +3732,8 @@
         "artistScore": 0,
         "artistGatePassed": false,
         "titleGatePassed": false,
-        "candidateTitle": "For Broken Ears",
-        "candidateArtist": "Tems",
+        "candidateTitle": "Ordinary - Single",
+        "candidateArtist": "Alex Warren",
         "wrapperType": "collection",
         "kind": null,
         "rapidfuzzEnabled": true
@@ -3914,26 +3891,52 @@
       }
     },
     {
-      "artistName": "טל ועקנין",
-      "artistChannelId": "UCGgyx4Qm9_UB8URmvU6Ynfg",
+      "artistName": "יהודה גרין",
+      "artistChannelId": "UC6s2xUPyMS4ZbPBALr9MmcQ",
       "aliasesUsed": [
-        "טל ועקנין",
-        "Tal and Aknin",
-        "tl oknin",
-        "tl oknyn",
-        "tl ocnin",
-        "tl ocnyn"
+        "יהודה גרין",
+        "Yehuda Green",
+        "yehuda grin",
+        "yehuda gryn",
+        "judah grin",
+        "judah gryn"
       ],
-      "title": "פאפאוטה - Papaoutai",
-      "expectedType": "SINGLE",
-      "bestScore": 58,
+      "title": "Land of Your Soul",
+      "expectedType": "ALBUM",
+      "bestScore": 41,
       "details": {
-        "titleScore": 28,
-        "artistScore": 24,
+        "titleScore": 0,
+        "artistScore": 35,
         "artistGatePassed": true,
         "titleGatePassed": false,
-        "candidateTitle": "פאפאוטה - Single",
-        "candidateArtist": "Tal Vaknin",
+        "candidateTitle": "והשב כהנים",
+        "candidateArtist": "Yehuda Green",
+        "wrapperType": "collection",
+        "kind": null,
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "יוני זי",
+      "artistChannelId": "UCkZ8Hbvfbzax0r-t7tQ9YLg",
+      "aliasesUsed": [
+        "יוני זי",
+        "Yoni Z",
+        "ioni zi",
+        "ioni zy",
+        "iony zi",
+        "iony zy"
+      ],
+      "title": "Within Your Walls 2.0",
+      "expectedType": "SINGLE",
+      "bestScore": 66,
+      "details": {
+        "titleScore": 60,
+        "artistScore": 0,
+        "artistGatePassed": false,
+        "titleGatePassed": true,
+        "candidateTitle": "Within Your Walls 2.0 (feat. Yoni Z) - Single",
+        "candidateArtist": "Aryeh Kunstler",
         "wrapperType": "track",
         "kind": "song",
         "rapidfuzzEnabled": true
@@ -3960,32 +3963,6 @@
         "titleGatePassed": false,
         "candidateTitle": "שהחיינו - שירי חנוכה",
         "candidateArtist": "Michoel Streicher",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "מנדי וולד",
-      "artistChannelId": "UCqYGK7-bY_nvTHfJsjFggOQ",
-      "aliasesUsed": [
-        "מנדי וולד",
-        "Mandy Wald",
-        "mndi oold",
-        "mndi ould",
-        "mndi ovld",
-        "mndi owld"
-      ],
-      "title": "L'chaim!",
-      "expectedType": "ALBUM",
-      "bestScore": 6,
-      "details": {
-        "titleScore": 0,
-        "artistScore": 0,
-        "artistGatePassed": false,
-        "titleGatePassed": false,
-        "candidateTitle": "Tusk (Remastered)",
-        "candidateArtist": "Fleetwood Mac",
         "wrapperType": "collection",
         "kind": null,
         "rapidfuzzEnabled": true
@@ -4164,6 +4141,32 @@
       }
     },
     {
+      "artistName": "טל ועקנין",
+      "artistChannelId": "UCGgyx4Qm9_UB8URmvU6Ynfg",
+      "aliasesUsed": [
+        "טל ועקנין",
+        "Tal and Aknin",
+        "tl oknin",
+        "tl oknyn",
+        "tl ocnin",
+        "tl ocnyn"
+      ],
+      "title": "פאפאוטה - Papaoutai",
+      "expectedType": "SINGLE",
+      "bestScore": 58,
+      "details": {
+        "titleScore": 28,
+        "artistScore": 24,
+        "artistGatePassed": true,
+        "titleGatePassed": false,
+        "candidateTitle": "פאפאוטה - Single",
+        "candidateArtist": "Tal Vaknin",
+        "wrapperType": "track",
+        "kind": "song",
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
       "artistName": "להקת ישיבה בויס",
       "artistChannelId": "UCGZBtS53Yqr3pB11RGkPCNA",
       "aliasesUsed": [
@@ -4188,32 +4191,6 @@
         "kind": "song",
         "rapidfuzzEnabled": true
       }
-    },
-    {
-      "artistName": "צליל וזמר",
-      "artistChannelId": "UCAPjT-v_5MLUUFra6tb-Pkg",
-      "aliasesUsed": [
-        "צליל וזמר",
-        "Sound and singer",
-        "tzlil ozmr",
-        "tzlil ozmer",
-        "tzlil uzmr",
-        "tzlil uzmer"
-      ],
-      "title": "Volume 2",
-      "expectedType": "ALBUM",
-      "bestScore": 22,
-      "details": {
-        "titleScore": 0,
-        "artistScore": 16,
-        "artistGatePassed": false,
-        "titleGatePassed": false,
-        "candidateTitle": "Songs in the Key of Life",
-        "candidateArtist": "Stevie Wonder",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
     }
   ],
   "warnings": [
@@ -4221,7 +4198,7 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwi3"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwjY"
     },
     {
       "type": "artist_read_failed",
@@ -4230,7 +4207,7 @@
       "message": "'musicImmersiveHeaderRenderer'"
     }
   ],
-  "nextArtistOffset": 154,
+  "nextArtistOffset": 195,
   "itemsRetainedFromPreviousFeed": 30,
-  "completedAt": "2026-11-27T11:38:57.064696+00:00"
+  "completedAt": "2026-11-28T10:55:23.338931+00:00"
 }
