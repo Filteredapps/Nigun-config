@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:21:27.906217+00:00",
+  "generatedAt": "2026-12-02T23:36:23.974229+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_and_hebrew_transliteration",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v4_popular",
   "allowedArtistsCount": 288,
@@ -24,12 +24,12 @@
   "itunes429SleepSeconds": 90,
   "itunesMaxRetries": 2,
   "maxItunesLookupsTotal": 1000,
-  "artistNetworkReads": 286,
-  "artistReadErrors": 2,
-  "youtubeExpandErrors": 1,
-  "youtubeAlbumSourceItems": 549,
-  "youtubeSingleSourceItems": 900,
-  "youtubePopularSongSourceItems": 1210,
+  "artistNetworkReads": 285,
+  "artistReadErrors": 3,
+  "youtubeExpandErrors": 0,
+  "youtubeAlbumSourceItems": 550,
+  "youtubeSingleSourceItems": 899,
+  "youtubePopularSongSourceItems": 1205,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 5,
@@ -41,177 +41,23 @@
     "pop",
     "alternative"
   ],
-  "youtubeAlbumDrilldownReads": 0,
+  "youtubeAlbumDrilldownReads": 1,
   "youtubeAlbumDrilldownErrors": 0,
   "itunesNetworkReads": 1000,
-  "itunesCacheHits": 699,
+  "itunesCacheHits": 481,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
-  "itunesLookupsSkippedByLimit": 525,
+  "itunesLookupsSkippedByLimit": 576,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 678,
+  "itemsSkippedNoItunesCandidate": 681,
   "itemsSkippedWeakItunesCandidate": 31,
   "itemsSkippedMissingItunesReleaseDate": 0,
-  "itemsSkippedOldRelease": 623,
-  "itemsGeneratedBeforeDedupe": 148,
-  "itemsGeneratedAfterDedupe": 139,
+  "itemsSkippedOldRelease": 619,
+  "itemsGeneratedBeforeDedupe": 149,
+  "itemsGeneratedAfterDedupe": 140,
   "albumsGeneratedAfterDedupe": 21,
-  "singlesGeneratedAfterDedupe": 118,
+  "singlesGeneratedAfterDedupe": 119,
   "artistsWithAutoAliases": [
-    {
-      "artistName": "שמחה פרידמן",
-      "youtubeChannelId": "UCeCsGFl3pIofvlOg9X9RWiQ",
-      "autoAliases": [
-        "shmchh pridmn",
-        "shmchh prydmn",
-        "shmchh fridmn",
-        "shmchh frydmn",
-        "shmch pridmn",
-        "shmch prydmn",
-        "shmch fridmn",
-        "shmch frydmn"
-      ]
-    },
-    {
-      "artistName": "שמילי אונגר",
-      "youtubeChannelId": "UCckg6lcQaW00lvNHwCjo7xA",
-      "autoAliases": [
-        "shmili ongr",
-        "shmili ungr",
-        "shmili aungr",
-        "shmily ongr",
-        "shmily ungr",
-        "shmily aungr",
-        "shmyli ongr",
-        "shmyli ungr"
-      ]
-    },
-    {
-      "artistName": "שמעון טובול",
-      "youtubeChannelId": "UCG5blpzBZvgAcQyhj-N5-XA",
-      "autoAliases": [
-        "shmon tobol",
-        "shmon tobul",
-        "shmon tobvl",
-        "shmon tobwl",
-        "shmon tovol",
-        "shmon tovul",
-        "shmun tobol",
-        "shmun tobul"
-      ]
-    },
-    {
-      "artistName": "שמעון סיבוני",
-      "youtubeChannelId": "UCN_A9Q1yloXbjbp0-mweDCw",
-      "autoAliases": [
-        "shmon siboni",
-        "shmon sibony",
-        "shmon sibuni",
-        "shmon sibuny",
-        "shmon sibvni",
-        "shmon sibvny",
-        "shmun siboni",
-        "shmun sibony"
-      ]
-    },
-    {
-      "artistName": "שרגי גשטטנר",
-      "youtubeChannelId": "UCJPbzKH6CqVj-_ofxBHMYsg",
-      "autoAliases": [
-        "shrgi gshttnr",
-        "shrgi gsttnr",
-        "shrgy gshttnr",
-        "shrgy gsttnr",
-        "srgi gshttnr",
-        "srgi gsttnr",
-        "srgy gshttnr",
-        "srgy gsttnr"
-      ]
-    },
-    {
-      "artistName": "שרולי גרין",
-      "youtubeChannelId": "UCEjcKdpkZkvgT5ISMGV5DCg",
-      "autoAliases": [
-        "shroli grin",
-        "shroli gryn",
-        "shroly grin",
-        "shroly gryn",
-        "shruli grin",
-        "shruli gryn",
-        "shruly grin",
-        "shruly gryn"
-      ]
-    },
-    {
-      "artistName": "שרולי ליפשיץ",
-      "youtubeChannelId": "UCUeaVzUToUL4xcz8ny3peew",
-      "autoAliases": [
-        "shroli lipshitz",
-        "shroli lipshiz",
-        "shroli lipshytz",
-        "shroli lipshyz",
-        "shroli lipsitz",
-        "shroli lipsiz",
-        "shroly lipshitz",
-        "shroly lipshiz"
-      ]
-    },
-    {
-      "artistName": "שרוליק מנדלסון",
-      "youtubeChannelId": "UCfScwFxzDsy7Y777_P648sw",
-      "autoAliases": [
-        "shrolik mndlson",
-        "shrolik mndlsun",
-        "shrolik mndlsvn",
-        "shrolik mndlswn",
-        "shrolic mndlson",
-        "shrolic mndlsun",
-        "shrolic mndlsvn",
-        "shrolic mndlswn"
-      ]
-    },
-    {
-      "artistName": "שרוליק קלצקין",
-      "youtubeChannelId": "UCv4zIkEX_dhm6E7WSULMowQ",
-      "autoAliases": [
-        "shrolik kltzkin",
-        "shrolik kltzkyn",
-        "shrolik kltzcin",
-        "shrolik kltzcyn",
-        "shrolik klzkin",
-        "shrolik klzkyn",
-        "shrolic kltzkin",
-        "shrolic kltzkyn"
-      ]
-    },
-    {
-      "artistName": "תומר חתוכה",
-      "youtubeChannelId": "UCZ5hRU-wbaQZ0vFSGJrdHLQ",
-      "autoAliases": [
-        "tomr chtochh",
-        "tomr chtoch",
-        "tomr chtokh",
-        "tomr chtok",
-        "tomr chtokhh",
-        "tomr chtuchh",
-        "tomer chtochh",
-        "tomer chtoch"
-      ]
-    },
-    {
-      "artistName": "תזמורת המנגנים",
-      "youtubeChannelId": "UCYj7tMFZRtn7ch4OV8fBf0Q",
-      "autoAliases": [
-        "tzmort hmngnim",
-        "tzmort hmngnym",
-        "tzmors hmngnim",
-        "tzmors hmngnym",
-        "tzmurt hmngnim",
-        "tzmurt hmngnym",
-        "tzmurs hmngnim",
-        "tzmurs hmngnym"
-      ]
-    },
     {
       "artistName": "אבי אילסון",
       "youtubeChannelId": "UClhlH-uzEKhMTlJQWbD2nrA",
@@ -3240,130 +3086,163 @@
         "shmch leinr",
         "shmch leynr"
       ]
-    }
-  ],
-  "autoAliasExamples": [
+    },
     {
       "artistName": "שמחה פרידמן",
-      "aliasesUsed": [
-        "שמחה פרידמן",
-        "Simcha Friedman",
+      "youtubeChannelId": "UCeCsGFl3pIofvlOg9X9RWiQ",
+      "autoAliases": [
         "shmchh pridmn",
         "shmchh prydmn",
         "shmchh fridmn",
-        "shmchh frydmn"
+        "shmchh frydmn",
+        "shmch pridmn",
+        "shmch prydmn",
+        "shmch fridmn",
+        "shmch frydmn"
       ]
     },
     {
       "artistName": "שמילי אונגר",
-      "aliasesUsed": [
-        "שמילי אונגר",
-        "Shamilie Unger",
+      "youtubeChannelId": "UCckg6lcQaW00lvNHwCjo7xA",
+      "autoAliases": [
         "shmili ongr",
         "shmili ungr",
         "shmili aungr",
-        "shmily ongr"
+        "shmily ongr",
+        "shmily ungr",
+        "shmily aungr",
+        "shmyli ongr",
+        "shmyli ungr"
       ]
     },
     {
       "artistName": "שמעון טובול",
-      "aliasesUsed": [
-        "שמעון טובול",
-        "Shimon Tobul",
+      "youtubeChannelId": "UCG5blpzBZvgAcQyhj-N5-XA",
+      "autoAliases": [
         "shmon tobol",
         "shmon tobul",
         "shmon tobvl",
-        "shmon tobwl"
+        "shmon tobwl",
+        "shmon tovol",
+        "shmon tovul",
+        "shmun tobol",
+        "shmun tobul"
       ]
     },
     {
       "artistName": "שמעון סיבוני",
-      "aliasesUsed": [
-        "שמעון סיבוני",
-        "Shimon Siboni",
+      "youtubeChannelId": "UCN_A9Q1yloXbjbp0-mweDCw",
+      "autoAliases": [
         "shmon siboni",
         "shmon sibony",
         "shmon sibuni",
-        "shmon sibuny"
+        "shmon sibuny",
+        "shmon sibvni",
+        "shmon sibvny",
+        "shmun siboni",
+        "shmun sibony"
       ]
     },
     {
       "artistName": "שרגי גשטטנר",
-      "aliasesUsed": [
-        "שרגי גשטטנר",
-        "Shregi Gesttner",
+      "youtubeChannelId": "UCJPbzKH6CqVj-_ofxBHMYsg",
+      "autoAliases": [
         "shrgi gshttnr",
         "shrgi gsttnr",
         "shrgy gshttnr",
-        "shrgy gsttnr"
+        "shrgy gsttnr",
+        "srgi gshttnr",
+        "srgi gsttnr",
+        "srgy gshttnr",
+        "srgy gsttnr"
       ]
     },
     {
       "artistName": "שרולי גרין",
-      "aliasesUsed": [
-        "שרולי גרין",
-        "Charoli Green",
+      "youtubeChannelId": "UCEjcKdpkZkvgT5ISMGV5DCg",
+      "autoAliases": [
         "shroli grin",
         "shroli gryn",
         "shroly grin",
-        "shroly gryn"
+        "shroly gryn",
+        "shruli grin",
+        "shruli gryn",
+        "shruly grin",
+        "shruly gryn"
       ]
     },
     {
       "artistName": "שרולי ליפשיץ",
-      "aliasesUsed": [
-        "שרולי ליפשיץ",
-        "Sharoli Lifshitz",
+      "youtubeChannelId": "UCUeaVzUToUL4xcz8ny3peew",
+      "autoAliases": [
         "shroli lipshitz",
         "shroli lipshiz",
         "shroli lipshytz",
-        "shroli lipshyz"
+        "shroli lipshyz",
+        "shroli lipsitz",
+        "shroli lipsiz",
+        "shroly lipshitz",
+        "shroly lipshiz"
       ]
     },
     {
       "artistName": "שרוליק מנדלסון",
-      "aliasesUsed": [
-        "שרוליק מנדלסון",
-        "Shrolik Mendelssohn",
+      "youtubeChannelId": "UCfScwFxzDsy7Y777_P648sw",
+      "autoAliases": [
         "shrolik mndlson",
         "shrolik mndlsun",
         "shrolik mndlsvn",
-        "shrolik mndlswn"
+        "shrolik mndlswn",
+        "shrolic mndlson",
+        "shrolic mndlsun",
+        "shrolic mndlsvn",
+        "shrolic mndlswn"
       ]
     },
     {
       "artistName": "שרוליק קלצקין",
-      "aliasesUsed": [
-        "שרוליק קלצקין",
-        "Shrolik Klatskin",
+      "youtubeChannelId": "UCv4zIkEX_dhm6E7WSULMowQ",
+      "autoAliases": [
         "shrolik kltzkin",
         "shrolik kltzkyn",
         "shrolik kltzcin",
-        "shrolik kltzcyn"
+        "shrolik kltzcyn",
+        "shrolik klzkin",
+        "shrolik klzkyn",
+        "shrolic kltzkin",
+        "shrolic kltzkyn"
       ]
     },
     {
       "artistName": "תומר חתוכה",
-      "aliasesUsed": [
-        "תומר חתוכה",
-        "Tomer is cut",
+      "youtubeChannelId": "UCZ5hRU-wbaQZ0vFSGJrdHLQ",
+      "autoAliases": [
         "tomr chtochh",
         "tomr chtoch",
         "tomr chtokh",
-        "tomr chtok"
+        "tomr chtok",
+        "tomr chtokhh",
+        "tomr chtuchh",
+        "tomer chtochh",
+        "tomer chtoch"
       ]
     },
     {
       "artistName": "תזמורת המנגנים",
-      "aliasesUsed": [
-        "תזמורת המנגנים",
-        "The musicians' orchestra",
+      "youtubeChannelId": "UCYj7tMFZRtn7ch4OV8fBf0Q",
+      "autoAliases": [
         "tzmort hmngnim",
         "tzmort hmngnym",
         "tzmors hmngnim",
-        "tzmors hmngnym"
+        "tzmors hmngnym",
+        "tzmurt hmngnim",
+        "tzmurt hmngnym",
+        "tzmurs hmngnim",
+        "tzmurs hmngnym"
       ]
-    },
+    }
+  ],
+  "autoAliasExamples": [
     {
       "artistName": "אבי אילסון",
       "aliasesUsed": [
@@ -3453,51 +3332,125 @@
         "Avishai Eshel",
         "avishai"
       ]
+    },
+    {
+      "artistName": "אבישי רוזן",
+      "aliasesUsed": [
+        "אבישי רוזן",
+        "Avishai Rosen",
+        "avishai rozn",
+        "avishai ruzn",
+        "avishai rvzn",
+        "avishai rwzn"
+      ]
+    },
+    {
+      "artistName": "אברהם חיים גרין",
+      "aliasesUsed": [
+        "אברהם חיים גרין",
+        "Avraham Haim Green",
+        "avraham chaim grin",
+        "avraham chaim gryn",
+        "avraham haim grin",
+        "avraham haim gryn"
+      ]
+    },
+    {
+      "artistName": "אברהם שלום",
+      "aliasesUsed": [
+        "אברהם שלום",
+        "Avraham Shalom",
+        "avraham shlom",
+        "avraham shlum",
+        "avraham shlvm",
+        "avraham shlwm"
+      ]
+    },
+    {
+      "artistName": "אברומי ברקו",
+      "aliasesUsed": [
+        "אברומי ברקו",
+        "Avromy Barko",
+        "avrumi brko",
+        "avrumi brku",
+        "avrumi brkv",
+        "avrumi brkw"
+      ]
+    },
+    {
+      "artistName": "אברומי וינברג",
+      "aliasesUsed": [
+        "אברומי וינברג",
+        "Avromy Weinberg",
+        "avrumi oynbrg",
+        "avrumi oynvrg",
+        "avrumi oinbrg",
+        "avrumi oinvrg"
+      ]
+    },
+    {
+      "artistName": "אברומי פלאם",
+      "aliasesUsed": [
+        "אברומי פלאם",
+        "Avromy Flam",
+        "avrumi plm",
+        "avrumi flm",
+        "avromi plm",
+        "avromi flm"
+      ]
+    },
+    {
+      "artistName": "אברימי לונגר",
+      "aliasesUsed": [
+        "אברימי לונגר",
+        "Avrami Longer",
+        "longr",
+        "lungr",
+        "lvngr",
+        "lwngr"
+      ]
+    },
+    {
+      "artistName": "אברימי רוט",
+      "aliasesUsed": [
+        "אברימי רוט",
+        "Avrami Roth",
+        "rot",
+        "rut",
+        "rvt",
+        "rwt"
+      ]
+    },
+    {
+      "artistName": "אהרון רזאל",
+      "aliasesUsed": [
+        "אהרון רזאל",
+        "Aharon Razel",
+        "rzl"
+      ]
+    },
+    {
+      "artistName": "אהרן רזאל",
+      "aliasesUsed": [
+        "אהרן רזאל",
+        "Aharon Razel",
+        "aharon rzl",
+        "aaron rzl"
+      ]
+    },
+    {
+      "artistName": "אודי דוידי",
+      "aliasesUsed": [
+        "אודי דוידי",
+        "Odi Davidi",
+        "odi doydi",
+        "odi doydy",
+        "odi doidi",
+        "odi doidy"
+      ]
     }
   ],
   "weakMatches": [
-    {
-      "artistName": "Dov Levine",
-      "artistChannelId": "UCZc121O8NJKWS3cVCMLuPEQ",
-      "aliasesUsed": [
-        "Dov Levine"
-      ],
-      "title": "The Greatest Wedding Album, Vol. 3 - starring Dov Levine",
-      "expectedType": "ALBUM",
-      "bestScore": 66,
-      "details": {
-        "titleScore": 60,
-        "artistScore": 0,
-        "artistGatePassed": false,
-        "titleGatePassed": true,
-        "candidateTitle": "The Greatest Wedding Album - Volume 3 - starring Dov Levine",
-        "candidateArtist": "Various Artists",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "TYH Boys",
-      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
-      "aliasesUsed": [
-        "TYH Boys"
-      ],
-      "title": "CHANUKA – A Live Piano Album",
-      "expectedType": "ALBUM",
-      "bestScore": 34,
-      "details": {
-        "titleScore": 0,
-        "artistScore": 28,
-        "artistGatePassed": true,
-        "titleGatePassed": false,
-        "candidateTitle": "Billionaire - Single",
-        "candidateArtist": "Thank You Hashem & TYH Boys",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
     {
       "artistName": "אלי שוובל",
       "artistChannelId": "UCE2CVHIJgSAEjN5bCzsE6kA",
@@ -3655,23 +3608,44 @@
       }
     },
     {
-      "artistName": "MUNCH",
-      "artistChannelId": "UCionG5jvTEAeh8l_H3ldlgw",
+      "artistName": "Dov Levine",
+      "artistChannelId": "UCZc121O8NJKWS3cVCMLuPEQ",
       "aliasesUsed": [
-        "MUNCH"
+        "Dov Levine"
       ],
-      "title": "Run It Up (feat. Sly Vincent)",
-      "expectedType": "SINGLE",
-      "bestScore": 6,
+      "title": "The Greatest Wedding Album, Vol. 3 - starring Dov Levine",
+      "expectedType": "ALBUM",
+      "bestScore": 66,
       "details": {
-        "titleScore": 0,
+        "titleScore": 60,
         "artistScore": 0,
         "artistGatePassed": false,
+        "titleGatePassed": true,
+        "candidateTitle": "The Greatest Wedding Album - Volume 3 - starring Dov Levine",
+        "candidateArtist": "Various Artists",
+        "wrapperType": "collection",
+        "kind": null,
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "TYH Boys",
+      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
+      "aliasesUsed": [
+        "TYH Boys"
+      ],
+      "title": "CHANUKA – A Live Piano Album",
+      "expectedType": "ALBUM",
+      "bestScore": 34,
+      "details": {
+        "titleScore": 0,
+        "artistScore": 28,
+        "artistGatePassed": true,
         "titleGatePassed": false,
-        "candidateTitle": "Through the Season - Single",
-        "candidateArtist": "Dkupe",
-        "wrapperType": "track",
-        "kind": "song",
+        "candidateTitle": "Billionaire - Single",
+        "candidateArtist": "Thank You Hashem & TYH Boys",
+        "wrapperType": "collection",
+        "kind": null,
         "rapidfuzzEnabled": true
       }
     },
@@ -3936,42 +3910,21 @@
       }
     },
     {
-      "artistName": "TYH Boys",
-      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
+      "artistName": "MUNCH",
+      "artistChannelId": "UCionG5jvTEAeh8l_H3ldlgw",
       "aliasesUsed": [
-        "TYH Boys"
+        "MUNCH"
       ],
-      "title": "Healing Melodies 5 (Acapella)",
-      "expectedType": "ALBUM",
-      "bestScore": 66,
+      "title": "Run It Up (feat. Sly Vincent)",
+      "expectedType": "SINGLE",
+      "bestScore": 6,
       "details": {
-        "titleScore": 60,
+        "titleScore": 0,
         "artistScore": 0,
         "artistGatePassed": false,
-        "titleGatePassed": true,
-        "candidateTitle": "Healing Melodies 5 (Acapella)",
-        "candidateArtist": "Thank You Hashem",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "Yidi Bialostozky",
-      "artistChannelId": "UCsOh9VaqwlAyjoS7cU1nxdw",
-      "aliasesUsed": [
-        "Yidi Bialostozky"
-      ],
-      "title": "Dor holech (Live)",
-      "expectedType": "SINGLE",
-      "bestScore": 57,
-      "details": {
-        "titleScore": 16,
-        "artistScore": 35,
-        "artistGatePassed": true,
         "titleGatePassed": false,
-        "candidateTitle": "Keilu (כאילו)",
-        "candidateArtist": "Yidi Bialostozky",
+        "candidateTitle": "Through the Season - Single",
+        "candidateArtist": "Dkupe",
         "wrapperType": "track",
         "kind": "song",
         "rapidfuzzEnabled": true
@@ -4050,32 +4003,6 @@
         "titleGatePassed": false,
         "candidateTitle": "שהחיינו - שירי חנוכה",
         "candidateArtist": "Michoel Streicher",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "מנדי וולד",
-      "artistChannelId": "UCqYGK7-bY_nvTHfJsjFggOQ",
-      "aliasesUsed": [
-        "מנדי וולד",
-        "Mandy Wald",
-        "mndi oold",
-        "mndi ould",
-        "mndi ovld",
-        "mndi owld"
-      ],
-      "title": "L'chaim!",
-      "expectedType": "ALBUM",
-      "bestScore": 6,
-      "details": {
-        "titleScore": 0,
-        "artistScore": 0,
-        "artistGatePassed": false,
-        "titleGatePassed": false,
-        "candidateTitle": "The Dance (Live)",
-        "candidateArtist": "Fleetwood Mac",
         "wrapperType": "collection",
         "kind": null,
         "rapidfuzzEnabled": true
@@ -4186,6 +4113,48 @@
       }
     },
     {
+      "artistName": "TYH Boys",
+      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
+      "aliasesUsed": [
+        "TYH Boys"
+      ],
+      "title": "Healing Melodies 5 (Acapella)",
+      "expectedType": "ALBUM",
+      "bestScore": 66,
+      "details": {
+        "titleScore": 60,
+        "artistScore": 0,
+        "artistGatePassed": false,
+        "titleGatePassed": true,
+        "candidateTitle": "Healing Melodies 5 (Acapella)",
+        "candidateArtist": "Thank You Hashem",
+        "wrapperType": "collection",
+        "kind": null,
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "Yidi Bialostozky",
+      "artistChannelId": "UCsOh9VaqwlAyjoS7cU1nxdw",
+      "aliasesUsed": [
+        "Yidi Bialostozky"
+      ],
+      "title": "Dor holech (Live)",
+      "expectedType": "SINGLE",
+      "bestScore": 57,
+      "details": {
+        "titleScore": 16,
+        "artistScore": 35,
+        "artistGatePassed": true,
+        "titleGatePassed": false,
+        "candidateTitle": "Keilu (כאילו)",
+        "candidateArtist": "Yidi Bialostozky",
+        "wrapperType": "track",
+        "kind": "song",
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
       "artistName": "להקת ישיבה בויס",
       "artistChannelId": "UCGZBtS53Yqr3pB11RGkPCNA",
       "aliasesUsed": [
@@ -4208,6 +4177,32 @@
         "candidateArtist": "Dan + Shay",
         "wrapperType": "track",
         "kind": "song",
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "מנדי וולד",
+      "artistChannelId": "UCqYGK7-bY_nvTHfJsjFggOQ",
+      "aliasesUsed": [
+        "מנדי וולד",
+        "Mandy Wald",
+        "mndi oold",
+        "mndi ould",
+        "mndi ovld",
+        "mndi owld"
+      ],
+      "title": "L'chaim!",
+      "expectedType": "ALBUM",
+      "bestScore": 6,
+      "details": {
+        "titleScore": 0,
+        "artistScore": 0,
+        "artistGatePassed": false,
+        "titleGatePassed": false,
+        "candidateTitle": "The Dance (Live)",
+        "candidateArtist": "Fleetwood Mac",
+        "wrapperType": "collection",
+        "kind": null,
         "rapidfuzzEnabled": true
       }
     },
@@ -4240,12 +4235,6 @@
   ],
   "warnings": [
     {
-      "type": "youtube_expand_failed",
-      "artistChannelId": "UCFaqeWT7ZBJsdeOvCWvYhfA",
-      "category": "singles",
-      "message": "\"Unable to find 'musicCarouselShelfRenderer' using path ['musicCarouselShelfRenderer', 'contents'] on {'itemSectionRenderer': {'contents': [{'messageRenderer': {'trackingParams': 'CAMQljsYACITCI6sltrpspgDFVm90QQdUlMoNA==', 'subtext': {'messageSubtextRenderer': {'text': {'runs': [{'text': 'Something "
-    },
-    {
       "type": "artist_read_failed",
       "artistName": "גלעד פוטולסקי",
       "artistChannelId": "UCeki_KBPssr3gz3Zl53DDCQ",
@@ -4253,12 +4242,18 @@
     },
     {
       "type": "artist_read_failed",
+      "artistName": "יוני אליאב",
+      "artistChannelId": "UC-GfYOy3knA_Lz-k_kidrOA",
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA0Q8JMBGAEiEwiT"
+    },
+    {
+      "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwi0"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwi8"
     }
   ],
-  "nextArtistOffset": 30,
+  "nextArtistOffset": 71,
   "itemsRetainedFromPreviousFeed": 31,
-  "completedAt": "2026-12-01T19:40:10.653454+00:00"
+  "completedAt": "2026-12-03T00:55:55.633428+00:00"
 }
