@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "generatedAt": "2027-01-01T09:03:17.721352+00:00",
+  "generatedAt": "2027-01-02T08:41:06.763534+00:00",
   "source": "itunes_youtube_music",
   "strategy": "itunes_metadata_youtube_playback_ids_hebrew_transliteration_popular_rankings_artist_genre_shelves",
   "allowedArtistsCount": 288,
@@ -4137,10 +4137,10 @@
       "originalName": "חנן בן ארי",
       "channelId": "UCz4N_ARAr1VxGzXq_Xj850g",
       "thumbnailUrl": "https://lh3.googleusercontent.com/YRkSh6M1xT0rhCIQYATePoT0a3j3XaxUCxyajxthQwTUYUD6-ZgE0Qqmahj1bMa0i_rHC9zbFpnJYw83=w2880-h1200-p-l90-rj",
-      "subscriberCount": 366000,
-      "subscriberCountText": "366K",
-      "monthlyListeners": 366000,
-      "monthlyListenersText": "366K",
+      "subscriberCount": 367000,
+      "subscriberCountText": "367K",
+      "monthlyListeners": 367000,
+      "monthlyListenersText": "367K",
       "source": "youtube_music_artist_page"
     },
     {
@@ -4245,10 +4245,10 @@
       "originalName": "מרדכי שפירא",
       "channelId": "UCm5x_womXL5E7TAYca5JkZQ",
       "thumbnailUrl": "https://lh3.googleusercontent.com/cKDB4Ojfyc-v4cQQBBSK9EUFNJa7IO3FBBRLaENJ6u_0-3TODSDA20QlBC8gnFnDXaW-366VnN_3O3Fv=w1920-h800-p-l90-rj",
-      "subscriberCount": 83300,
-      "subscriberCountText": "83.3K",
-      "monthlyListeners": 83300,
-      "monthlyListenersText": "83.3K",
+      "subscriberCount": 83400,
+      "subscriberCountText": "83.4K",
+      "monthlyListeners": 83400,
+      "monthlyListenersText": "83.4K",
       "source": "youtube_music_artist_page"
     },
     {
@@ -4385,7 +4385,7 @@
       "youtubeId": "Y_uKn_ygHto",
       "artworkUrl": "https://yt3.googleusercontent.com/thEVCEvr8jC2NAiUviGgntJ_xHtyNU_iqonS4vOVjaNLcR4gbOt-Y32PJ8lbNDQf0H1v-Yk9um6qwP-e=w120-h120-l90-rj",
       "monthlyPlaysText": null,
-      "monthlyPlays": 365999,
+      "monthlyPlays": 366999,
       "source": "youtube_music_artist_songs",
       "sourceRank": 1
     },
@@ -4401,7 +4401,7 @@
       "youtubeId": "iA-v_mPhhbY",
       "artworkUrl": "https://yt3.googleusercontent.com/YqP6uryIihSPeVc3B4TTdSIbU1r7T4iOSd6z43obf1PHTYvN58t7638kreOdMUHaU3K91JlTOrWERz9XRw=w120-h120-l90-rj",
       "monthlyPlaysText": null,
-      "monthlyPlays": 365998,
+      "monthlyPlays": 366998,
       "source": "youtube_music_artist_songs",
       "sourceRank": 2
     },
@@ -4417,7 +4417,7 @@
       "youtubeId": "KTbD5sF8rJ8",
       "artworkUrl": "https://yt3.googleusercontent.com/S8AmRG52pkT5J7LA9pV90wMbGiCjDH7pVI0gykWp8aZ2P2H13JyQ8f5hBZqbpzrm00grWsHrym1p1M-j=w120-h120-l90-rj",
       "monthlyPlaysText": null,
-      "monthlyPlays": 365997,
+      "monthlyPlays": 366997,
       "source": "youtube_music_artist_songs",
       "sourceRank": 3
     },
@@ -4433,7 +4433,7 @@
       "youtubeId": "frGaI4QwM2g",
       "artworkUrl": "https://yt3.googleusercontent.com/wzHKWNxKSwguMUfvFGLHB8c6dr09nPFJjLCQCK4xq6xljy5aP2wYPB5jcyCXfjvD3_OKqdlVr4hvh1Y=w120-h120-l90-rj",
       "monthlyPlaysText": null,
-      "monthlyPlays": 365996,
+      "monthlyPlays": 366996,
       "source": "youtube_music_artist_songs",
       "sourceRank": 4
     },
@@ -4449,7 +4449,7 @@
       "youtubeId": "IoFY1CJGIIA",
       "artworkUrl": "https://yt3.googleusercontent.com/8BF4iTCzfXjpCE6Z9T3HeKWO-pXFIl76CAAVRjFM1rMUGQE50z7KhBzub4PLrIvZDpMg2mFP4bMrWTI=w120-h120-l90-rj",
       "monthlyPlaysText": null,
-      "monthlyPlays": 365995,
+      "monthlyPlays": 366995,
       "source": "youtube_music_artist_songs",
       "sourceRank": 5
     },
@@ -4582,22 +4582,6 @@
       "sourceRank": 3
     },
     {
-      "title": "Too Close (Acoustic)",
-      "youtubeTitle": "Too Close (Acoustic)",
-      "originalTitle": "Too Close (Acoustic)",
-      "artistName": "Alex Clare",
-      "youtubeArtistName": "Alex Clare",
-      "originalArtistName": "Alex Clare",
-      "artistChannelId": "UCZa7crFd_TP-vDn4fUdzqTw",
-      "youtubeVideoId": "JJqjqPXL1XQ",
-      "youtubeId": "JJqjqPXL1XQ",
-      "artworkUrl": "https://yt3.googleusercontent.com/CuPa6pcbbvdaE6c6W0-1z1cUAfRwpqkg2he90SG0l8tAYn_yZpPHOCfCkoTElf_LUgiymADk0x4hk4TN=w120-h120-l90-rj",
-      "monthlyPlaysText": null,
-      "monthlyPlays": 306996,
-      "source": "youtube_music_artist_songs",
-      "sourceRank": 4
-    },
-    {
       "title": "Flying Carpet (feat. Afiko.man)",
       "youtubeTitle": "Flying Carpet (feat. Afiko.man)",
       "originalTitle": "Flying Carpet (feat. Afiko.man)",
@@ -4608,6 +4592,22 @@
       "youtubeVideoId": "Ks_Zjnv8fAo",
       "youtubeId": "Ks_Zjnv8fAo",
       "artworkUrl": "https://yt3.googleusercontent.com/WVQrnir1a-XxsY_mhSH8RKn92kUQAsrLeX3bmyfGhdZGNVjjx4K7oxrJgj2IqYr3PwePLHHTsO9w2VbD=w120-h120-l90-rj",
+      "monthlyPlaysText": null,
+      "monthlyPlays": 306996,
+      "source": "youtube_music_artist_songs",
+      "sourceRank": 4
+    },
+    {
+      "title": "Too Close (Acoustic)",
+      "youtubeTitle": "Too Close (Acoustic)",
+      "originalTitle": "Too Close (Acoustic)",
+      "artistName": "Alex Clare",
+      "youtubeArtistName": "Alex Clare",
+      "originalArtistName": "Alex Clare",
+      "artistChannelId": "UCZa7crFd_TP-vDn4fUdzqTw",
+      "youtubeVideoId": "JJqjqPXL1XQ",
+      "youtubeId": "JJqjqPXL1XQ",
+      "artworkUrl": "https://yt3.googleusercontent.com/CuPa6pcbbvdaE6c6W0-1z1cUAfRwpqkg2he90SG0l8tAYn_yZpPHOCfCkoTElf_LUgiymADk0x4hk4TN=w120-h120-l90-rj",
       "monthlyPlaysText": null,
       "monthlyPlays": 306995,
       "source": "youtube_music_artist_songs",
@@ -4730,10 +4730,10 @@
           "source": "youtube_music_artist_page"
         },
         {
-          "subscriberCount": 83300,
-          "subscriberCountText": "83.3K",
-          "monthlyListeners": 83300,
-          "monthlyListenersText": "83.3K",
+          "subscriberCount": 83400,
+          "subscriberCountText": "83.4K",
+          "monthlyListeners": 83400,
+          "monthlyListenersText": "83.4K",
           "name": "מרדכי שפירא",
           "channelId": "UCm5x_womXL5E7TAYca5JkZQ",
           "thumbnailUrl": "https://lh3.googleusercontent.com/cKDB4Ojfyc-v4cQQBBSK9EUFNJa7IO3FBBRLaENJ6u_0-3TODSDA20QlBC8gnFnDXaW-366VnN_3O3Fv=w1920-h800-p-l90-rj",
@@ -5100,10 +5100,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 8260,
-          "subscriberCountText": "8.26K",
-          "monthlyListeners": 8260,
-          "monthlyListenersText": "8.26K",
+          "subscriberCount": 8270,
+          "subscriberCountText": "8.27K",
+          "monthlyListeners": 8270,
+          "monthlyListenersText": "8.27K",
           "name": "אבי מן",
           "channelId": "UCa_eksRjzpr-SUzynZKuysA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/hIjh8dEZ7f8ngAjzqg897AAlSk6MRTLuU56107PywueGJI-mBDdwPEK2Bx3Hx5RxRTVwtFLL=w2880-h1200-l90-rj-dcFVaWCqYI",
@@ -5150,10 +5150,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 7380,
-          "subscriberCountText": "7.38K",
-          "monthlyListeners": 7380,
-          "monthlyListenersText": "7.38K",
+          "subscriberCount": 7390,
+          "subscriberCountText": "7.39K",
+          "monthlyListeners": 7390,
+          "monthlyListenersText": "7.39K",
           "name": "ישראל אדלר",
           "channelId": "UCpc86zuxJNzfsHI2_h5yhCA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/BjiDhA6-Xh_9FXYOnBh5jzrKw72Z-K4XbRTyawU6w-OTPxaYqf7VUdG8wjrKV7hajVO_SwVgvA=w982-h409-l90-rj-dcqWWQzakH",
@@ -5310,10 +5310,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 5530,
-          "subscriberCountText": "5.53K",
-          "monthlyListeners": 5530,
-          "monthlyListenersText": "5.53K",
+          "subscriberCount": 5520,
+          "subscriberCountText": "5.52K",
+          "monthlyListeners": 5520,
+          "monthlyListenersText": "5.52K",
           "name": "רולי דיקמן",
           "channelId": "UC2aimwcezjVPh8D4bqLMWXw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/rrTh53pVNV3V7FrKnFFrJ2YLONTI6eow227dRe4h50OBc-VA3PqNhFkbVTrv9zkPPBOzTR-KjDI=w2044-h851-l90-rj-dcnXOQjK0G",
@@ -5430,20 +5430,20 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 3610,
-          "subscriberCountText": "3.61K",
-          "monthlyListeners": 3610,
-          "monthlyListenersText": "3.61K",
+          "subscriberCount": 3640,
+          "subscriberCountText": "3.64K",
+          "monthlyListeners": 3640,
+          "monthlyListenersText": "3.64K",
           "name": "Yidi Bialostozky",
           "channelId": "UCsOh9VaqwlAyjoS7cU1nxdw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/DKw8yK7PSMhy0TzEzgbkEZRH02r5VAZ8bbVKdiGeS9XZapBZG99eo-Z8nn2_b6lfR6CYyV5NEKPhiT4=w2880-h1200-p-l90-rj",
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 3070,
-          "subscriberCountText": "3.07K",
-          "monthlyListeners": 3070,
-          "monthlyListenersText": "3.07K",
+          "subscriberCount": 3080,
+          "subscriberCountText": "3.08K",
+          "monthlyListeners": 3080,
+          "monthlyListenersText": "3.08K",
           "name": "ג'ואי ניוקומב (Joey Newcomb)",
           "channelId": "UC1QsA-Q6SUKX9gWi1heQDEA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/lG0VlHcOe-2KNHX8R02Me6T_T792SYRkJ7Jqj7nQs_1fJ2p_KmBvDPMQVT78NII3BkR2ECDMORSK9KZjgw=w2880-h1200-p-l90-rj",
@@ -5630,13 +5630,13 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 1490,
-          "subscriberCountText": "1.49K",
-          "monthlyListeners": 1490,
-          "monthlyListenersText": "1.49K",
+          "subscriberCount": 1480,
+          "subscriberCountText": "1.48K",
+          "monthlyListeners": 1480,
+          "monthlyListenersText": "1.48K",
           "name": "אריה קונסטלר",
           "channelId": "UCvCfWc_qb7OMoGdgCWKbbgQ",
-          "thumbnailUrl": "https://yt3.googleusercontent.com/uair8fiknw_BP8uymulRHVKXHxmBWeBP8pGpJEsdhjMOPLm4PHv9F_Hjl2G_AvFVW6IX_HSreahQvKUg=w2880-h1200-p-l90-rj",
+          "thumbnailUrl": "https://yt3.googleusercontent.com/s_kgHwPf6NnBIxFt-va20H41DFbR9MdXlgpRVEfCg3X32x8tOIs7WoVzbYBbmQBHA0rnIZqf9bfi1vU=w2880-h1200-p-l90-rj",
           "source": "allowed_artists_genres"
         },
         {
@@ -5660,10 +5660,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 1280,
-          "subscriberCountText": "1.28K",
-          "monthlyListeners": 1280,
-          "monthlyListenersText": "1.28K",
+          "subscriberCount": 1290,
+          "subscriberCountText": "1.29K",
+          "monthlyListeners": 1290,
+          "monthlyListenersText": "1.29K",
           "name": "HBS",
           "channelId": "UCDG5-JDDZRlzXLRJd3rRAWw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/FcLGSCSbtrtQgHbwty5JDubjQ7x3Fi8zqPUKwnNu7UV3HCeyOxn2ZUq2hHfuCzF0NrCSdCHoDi9PfVDp=w2880-h1200-p-l90-rj",
@@ -5730,10 +5730,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 956,
-          "subscriberCountText": "956",
-          "monthlyListeners": 956,
-          "monthlyListenersText": "956",
+          "subscriberCount": 955,
+          "subscriberCountText": "955",
+          "monthlyListeners": 955,
+          "monthlyListenersText": "955",
           "name": "שמואל גריינמן",
           "channelId": "UC1H2TOEthiv6KA2PgId6EYQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/YHkbPOVNF4a48yqoAGJiox9-pD-sLKPk0VxBNoootUGihoa53Yf8Oj9RK8PoVOwLuMYrP9gVmJc=w2400-h1000-l90-rj-dcoUWQ7B0J",
@@ -5750,10 +5750,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 865,
-          "subscriberCountText": "865",
-          "monthlyListeners": 865,
-          "monthlyListenersText": "865",
+          "subscriberCount": 866,
+          "subscriberCountText": "866",
+          "monthlyListeners": 866,
+          "monthlyListenersText": "866",
           "name": "אלחנן אלחדד",
           "channelId": "UCue8u4IxRpP9t_Gen4xvGCw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/5qfYrcYbmcHlLwDM25flnWM0St2ce9FxpTvLosAFNJhqW1ikr5RIkPxlHtZU5gnjQ9ooBnDTXA=w1078-h449-l90-rj-dcqTWIzh0K",
@@ -5840,10 +5840,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 578,
-          "subscriberCountText": "578",
-          "monthlyListeners": 578,
-          "monthlyListenersText": "578",
+          "subscriberCount": 579,
+          "subscriberCountText": "579",
+          "monthlyListeners": 579,
+          "monthlyListenersText": "579",
           "name": "יואלי גרינפלד",
           "channelId": "UCSL3dOfqU4_o7mtH6GdfxkA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/sdeXyKz3172iyeOTyf3hsJid8harZtcftzO1WOVBUJc0rIXjap1JmSAPxhsZ2khNdh1PfJ24agwa9KY=w2880-h1200-p-l90-rj",
@@ -5870,10 +5870,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 552,
-          "subscriberCountText": "552",
-          "monthlyListeners": 552,
-          "monthlyListenersText": "552",
+          "subscriberCount": 553,
+          "subscriberCountText": "553",
+          "monthlyListeners": 553,
+          "monthlyListenersText": "553",
           "name": "יונתן שוורץ",
           "channelId": "UC8QdnhyXXB8Y6FHQTvtDuRQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/vk0Q0e4YdxmdnmpiAKN2nmqVwJv7LrToQVp91duy1EFz6vsDlHzPR9tqjVIauO_Sz38wWmzrqLKhw0E=w2880-h1200-p-l90-rj",
@@ -5900,10 +5900,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 500,
-          "subscriberCountText": "500",
-          "monthlyListeners": 500,
-          "monthlyListenersText": "500",
+          "subscriberCount": 503,
+          "subscriberCountText": "503",
+          "monthlyListeners": 503,
+          "monthlyListenersText": "503",
           "name": "לייבי וידר",
           "channelId": "UC4LXfHVem0dsBLO_uMwpbXw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/eNQDO7nEtyu-xIsD2eQEPuFJgxJEXyS1z1NtCb2n5tFM2TgeZ2Qwh-hMzHDez0tlmE9z59hcBw=w1884-h785-l90-rj-dcrSWWzhkK",
@@ -5930,10 +5930,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 433,
-          "subscriberCountText": "433",
-          "monthlyListeners": 433,
-          "monthlyListenersText": "433",
+          "subscriberCount": 434,
+          "subscriberCountText": "434",
+          "monthlyListeners": 434,
+          "monthlyListenersText": "434",
           "name": "מיכאל שטרייכר",
           "channelId": "UCl80Gv3npsInBbatoVaZgTQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/wICaL-Sk9E1CWXbFx9G3u58mzsG6uMWQqRHXTiDgQywttRp8pDTLReky0Gk8ZsmkMaX-G80EeQZ6mKwc7A=w1500-h625-p-l90-rj",
@@ -5950,10 +5950,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 369,
-          "subscriberCountText": "369",
-          "monthlyListeners": 369,
-          "monthlyListenersText": "369",
+          "subscriberCount": 368,
+          "subscriberCountText": "368",
+          "monthlyListeners": 368,
+          "monthlyListenersText": "368",
           "name": "יואלי שטיינברג",
           "channelId": "UCb9ed8F9w8AWxS96mfUKb5g",
           "thumbnailUrl": "https://yt3.googleusercontent.com/3cEsR2BKnO6u4fUBj87qg83y-QgwREORVv68JDrc3WL3hFrbrHTxAQNtEYDFtjIRK_pYOkaVMA=w1080-h450-l90-rj-dcGVeYKqII",
@@ -6014,19 +6014,19 @@
           "subscriberCountText": "295",
           "monthlyListeners": 295,
           "monthlyListenersText": "295",
-          "name": "משה גולדמן",
-          "channelId": "UCH5TWA46szWeEpZchukaYEg",
-          "thumbnailUrl": "https://yt3.googleusercontent.com/iljeXlhlsYcyxRrpP47aQv9NwPelecJFMjuAuSvxQhsuc0Sq3HvzfTuRs4sJv8MxfQt1p6JgB6dy9H83iw=w2880-h1200-p-l90-rj",
-          "source": "allowed_artists_genres"
-        },
-        {
-          "subscriberCount": 294,
-          "subscriberCountText": "294",
-          "monthlyListeners": 294,
-          "monthlyListenersText": "294",
           "name": "אלי קליין",
           "channelId": "UCony_70Oyz1c0sf098TuPrQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/fT_8LYE6HTcEOl5eXnM12LI5ADWB7xr4H5ZWzoYbwgH0mUQcVTDrNvdpd_Z2QQe0QzcmgDqG-AM=w1030-h429-l90-rj-dcLVWGriUI",
+          "source": "allowed_artists_genres"
+        },
+        {
+          "subscriberCount": 295,
+          "subscriberCountText": "295",
+          "monthlyListeners": 295,
+          "monthlyListenersText": "295",
+          "name": "משה גולדמן",
+          "channelId": "UCH5TWA46szWeEpZchukaYEg",
+          "thumbnailUrl": "https://yt3.googleusercontent.com/iljeXlhlsYcyxRrpP47aQv9NwPelecJFMjuAuSvxQhsuc0Sq3HvzfTuRs4sJv8MxfQt1p6JgB6dy9H83iw=w2880-h1200-p-l90-rj",
           "source": "allowed_artists_genres"
         },
         {
@@ -6090,30 +6090,30 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 236,
-          "subscriberCountText": "236",
-          "monthlyListeners": 236,
-          "monthlyListenersText": "236",
+          "subscriberCount": 238,
+          "subscriberCountText": "238",
+          "monthlyListeners": 238,
+          "monthlyListenersText": "238",
           "name": "דודי לינקר",
           "channelId": "UCG6vpYRUikXKfA8raPSS3nw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/ZF9tvxM2Tu0MeBLMICD9NCJJZWkBbVWhy_u_tGdOQmo-mcG9Tzr7sN_RH6xlx9VHS9TNmS9ooEc=w1066-h444-l90-rj-dcLWWKrq0H",
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 209,
-          "subscriberCountText": "209",
-          "monthlyListeners": 209,
-          "monthlyListenersText": "209",
+          "subscriberCount": 210,
+          "subscriberCountText": "210",
+          "monthlyListeners": 210,
+          "monthlyListenersText": "210",
           "name": "מוישי וולס",
           "channelId": "UCC3_Z1xG9ruAvyatSpsSMMg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/0rVIpM3pYr00wupzo3kYaOZKUYfMtNUI4_Ufd1EUCIGq7vNDIl8LgL_cSKkrhLAoDdiKBudfN5u7Uy3Z=w1425-h593-p-l90-rj",
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 202,
-          "subscriberCountText": "202",
-          "monthlyListeners": 202,
-          "monthlyListenersText": "202",
+          "subscriberCount": 203,
+          "subscriberCountText": "203",
+          "monthlyListeners": 203,
+          "monthlyListenersText": "203",
           "name": "Hershy Bleich",
           "channelId": "UCrzQywDiC4IhlNePUI-x_rw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/keRWeQgA1u2OMQlgB41jOQM1Hdwf6_kURWIoFHjeDreOFQ1yizhBeNippYiwM--jxf9YUtWtJtLUPDz4bQ=w2880-h1200-p-l90-rj",
@@ -6758,10 +6758,10 @@
       "title": "מוזיקה ישראלית",
       "artists": [
         {
-          "subscriberCount": 366000,
-          "subscriberCountText": "366K",
-          "monthlyListeners": 366000,
-          "monthlyListenersText": "366K",
+          "subscriberCount": 367000,
+          "subscriberCountText": "367K",
+          "monthlyListeners": 367000,
+          "monthlyListenersText": "367K",
           "name": "חנן בן ארי",
           "channelId": "UCz4N_ARAr1VxGzXq_Xj850g",
           "thumbnailUrl": "https://lh3.googleusercontent.com/YRkSh6M1xT0rhCIQYATePoT0a3j3XaxUCxyajxthQwTUYUD6-ZgE0Qqmahj1bMa0i_rHC9zbFpnJYw83=w2880-h1200-p-l90-rj",
@@ -6778,10 +6778,10 @@
           "source": "youtube_music_artist_page"
         },
         {
-          "subscriberCount": 43300,
-          "subscriberCountText": "43.3K",
-          "monthlyListeners": 43300,
-          "monthlyListenersText": "43.3K",
+          "subscriberCount": 43400,
+          "subscriberCountText": "43.4K",
+          "monthlyListeners": 43400,
+          "monthlyListenersText": "43.4K",
           "name": "שולי רנד",
           "channelId": "UCTG4V5TZqdj1EkI2aSqFD_Q",
           "thumbnailUrl": "https://lh3.googleusercontent.com/p4ljY9LLk5xwBrEdEPZII0xiAAHHYBmofJHGSsl7BYmx7WgX_7fFTPA9M5xJsbKBlawyWmYk3PctXw=w2880-h1200-p-l90-rj",
@@ -7164,20 +7164,20 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 6890,
-          "subscriberCountText": "6.89K",
-          "monthlyListeners": 6890,
-          "monthlyListenersText": "6.89K",
+          "subscriberCount": 6900,
+          "subscriberCountText": "6.9K",
+          "monthlyListeners": 6900,
+          "monthlyListenersText": "6.9K",
           "name": "אליקם בוטה",
           "channelId": "UCvJCPQJWlRlJXsEfT7Hfb5Q",
           "thumbnailUrl": "https://yt3.googleusercontent.com/xtKB7ecqIF603e3zh5P2r7cc6gc5ZHuJrzDQ3_Vg1pZD92CpQ5DwPKkc3kMj_RzacpUgHZFW3Q=w918-h382-l90-rj-dcKSWczpUK",
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 6660,
-          "subscriberCountText": "6.66K",
-          "monthlyListeners": 6660,
-          "monthlyListenersText": "6.66K",
+          "subscriberCount": 6650,
+          "subscriberCountText": "6.65K",
+          "monthlyListeners": 6650,
+          "monthlyListenersText": "6.65K",
           "name": "טל ועקנין",
           "channelId": "UCGgyx4Qm9_UB8URmvU6Ynfg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/Tz66zAmMRkSjo_Nw2HPgD5G1yPp721Wno-6kL8Dp1aAqz7g6yIq2fKhmxmgG5R76omJU9qqF=w910-h379-l90-rj-dcJTaaC54J",
@@ -7420,10 +7420,10 @@
       "title": "מוזיקת פופ",
       "artists": [
         {
-          "subscriberCount": 366000,
-          "subscriberCountText": "366K",
-          "monthlyListeners": 366000,
-          "monthlyListenersText": "366K",
+          "subscriberCount": 367000,
+          "subscriberCountText": "367K",
+          "monthlyListeners": 367000,
+          "monthlyListenersText": "367K",
           "name": "חנן בן ארי",
           "channelId": "UCz4N_ARAr1VxGzXq_Xj850g",
           "thumbnailUrl": "https://lh3.googleusercontent.com/YRkSh6M1xT0rhCIQYATePoT0a3j3XaxUCxyajxthQwTUYUD6-ZgE0Qqmahj1bMa0i_rHC9zbFpnJYw83=w2880-h1200-p-l90-rj",
@@ -7480,10 +7480,10 @@
           "source": "youtube_music_artist_page"
         },
         {
-          "subscriberCount": 83300,
-          "subscriberCountText": "83.3K",
-          "monthlyListeners": 83300,
-          "monthlyListenersText": "83.3K",
+          "subscriberCount": 83400,
+          "subscriberCountText": "83.4K",
+          "monthlyListeners": 83400,
+          "monthlyListenersText": "83.4K",
           "name": "מרדכי שפירא",
           "channelId": "UCm5x_womXL5E7TAYca5JkZQ",
           "thumbnailUrl": "https://lh3.googleusercontent.com/cKDB4Ojfyc-v4cQQBBSK9EUFNJa7IO3FBBRLaENJ6u_0-3TODSDA20QlBC8gnFnDXaW-366VnN_3O3Fv=w1920-h800-p-l90-rj",
@@ -7730,10 +7730,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 8260,
-          "subscriberCountText": "8.26K",
-          "monthlyListeners": 8260,
-          "monthlyListenersText": "8.26K",
+          "subscriberCount": 8270,
+          "subscriberCountText": "8.27K",
+          "monthlyListeners": 8270,
+          "monthlyListenersText": "8.27K",
           "name": "אבי מן",
           "channelId": "UCa_eksRjzpr-SUzynZKuysA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/hIjh8dEZ7f8ngAjzqg897AAlSk6MRTLuU56107PywueGJI-mBDdwPEK2Bx3Hx5RxRTVwtFLL=w2880-h1200-l90-rj-dcFVaWCqYI",
@@ -7770,10 +7770,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 6890,
-          "subscriberCountText": "6.89K",
-          "monthlyListeners": 6890,
-          "monthlyListenersText": "6.89K",
+          "subscriberCount": 6900,
+          "subscriberCountText": "6.9K",
+          "monthlyListeners": 6900,
+          "monthlyListenersText": "6.9K",
           "name": "אליקם בוטה",
           "channelId": "UCvJCPQJWlRlJXsEfT7Hfb5Q",
           "thumbnailUrl": "https://yt3.googleusercontent.com/xtKB7ecqIF603e3zh5P2r7cc6gc5ZHuJrzDQ3_Vg1pZD92CpQ5DwPKkc3kMj_RzacpUgHZFW3Q=w918-h382-l90-rj-dcKSWczpUK",
@@ -7790,10 +7790,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 6660,
-          "subscriberCountText": "6.66K",
-          "monthlyListeners": 6660,
-          "monthlyListenersText": "6.66K",
+          "subscriberCount": 6650,
+          "subscriberCountText": "6.65K",
+          "monthlyListeners": 6650,
+          "monthlyListenersText": "6.65K",
           "name": "טל ועקנין",
           "channelId": "UCGgyx4Qm9_UB8URmvU6Ynfg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/Tz66zAmMRkSjo_Nw2HPgD5G1yPp721Wno-6kL8Dp1aAqz7g6yIq2fKhmxmgG5R76omJU9qqF=w910-h379-l90-rj-dcJTaaC54J",
@@ -7850,10 +7850,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 5530,
-          "subscriberCountText": "5.53K",
-          "monthlyListeners": 5530,
-          "monthlyListenersText": "5.53K",
+          "subscriberCount": 5520,
+          "subscriberCountText": "5.52K",
+          "monthlyListeners": 5520,
+          "monthlyListenersText": "5.52K",
           "name": "רולי דיקמן",
           "channelId": "UC2aimwcezjVPh8D4bqLMWXw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/rrTh53pVNV3V7FrKnFFrJ2YLONTI6eow227dRe4h50OBc-VA3PqNhFkbVTrv9zkPPBOzTR-KjDI=w2044-h851-l90-rj-dcnXOQjK0G",
@@ -8146,10 +8146,10 @@
           "source": "youtube_music_artist_page"
         },
         {
-          "subscriberCount": 43300,
-          "subscriberCountText": "43.3K",
-          "monthlyListeners": 43300,
-          "monthlyListenersText": "43.3K",
+          "subscriberCount": 43400,
+          "subscriberCountText": "43.4K",
+          "monthlyListeners": 43400,
+          "monthlyListenersText": "43.4K",
           "name": "שולי רנד",
           "channelId": "UCTG4V5TZqdj1EkI2aSqFD_Q",
           "thumbnailUrl": "https://lh3.googleusercontent.com/p4ljY9LLk5xwBrEdEPZII0xiAAHHYBmofJHGSsl7BYmx7WgX_7fFTPA9M5xJsbKBlawyWmYk3PctXw=w2880-h1200-p-l90-rj",
@@ -8296,10 +8296,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 3070,
-          "subscriberCountText": "3.07K",
-          "monthlyListeners": 3070,
-          "monthlyListenersText": "3.07K",
+          "subscriberCount": 3080,
+          "subscriberCountText": "3.08K",
+          "monthlyListeners": 3080,
+          "monthlyListenersText": "3.08K",
           "name": "ג'ואי ניוקומב (Joey Newcomb)",
           "channelId": "UC1QsA-Q6SUKX9gWi1heQDEA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/lG0VlHcOe-2KNHX8R02Me6T_T792SYRkJ7Jqj7nQs_1fJ2p_KmBvDPMQVT78NII3BkR2ECDMORSK9KZjgw=w2880-h1200-p-l90-rj",
@@ -8376,13 +8376,13 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 1490,
-          "subscriberCountText": "1.49K",
-          "monthlyListeners": 1490,
-          "monthlyListenersText": "1.49K",
+          "subscriberCount": 1480,
+          "subscriberCountText": "1.48K",
+          "monthlyListeners": 1480,
+          "monthlyListenersText": "1.48K",
           "name": "אריה קונסטלר",
           "channelId": "UCvCfWc_qb7OMoGdgCWKbbgQ",
-          "thumbnailUrl": "https://yt3.googleusercontent.com/uair8fiknw_BP8uymulRHVKXHxmBWeBP8pGpJEsdhjMOPLm4PHv9F_Hjl2G_AvFVW6IX_HSreahQvKUg=w2880-h1200-p-l90-rj",
+          "thumbnailUrl": "https://yt3.googleusercontent.com/s_kgHwPf6NnBIxFt-va20H41DFbR9MdXlgpRVEfCg3X32x8tOIs7WoVzbYBbmQBHA0rnIZqf9bfi1vU=w2880-h1200-p-l90-rj",
           "source": "allowed_artists_genres"
         },
         {
@@ -8396,10 +8396,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 973,
-          "subscriberCountText": "973",
-          "monthlyListeners": 973,
-          "monthlyListenersText": "973",
+          "subscriberCount": 974,
+          "subscriberCountText": "974",
+          "monthlyListeners": 974,
+          "monthlyListenersText": "974",
           "name": "עדי רן",
           "channelId": "UCENpFg4g22Ore8X3TQNkU7Q",
           "thumbnailUrl": "https://yt3.googleusercontent.com/w1lkv6BQ7DRseVMOuC8zIpqbDtOWpfLphz1OIetTeH-yYd3Vy37ZX34lzbjk3IRMQ6SgczSoCaNVnyC33A=w2880-h1200-p-l90-rj",
@@ -8466,10 +8466,10 @@
           "source": "allowed_artists_genres"
         },
         {
-          "subscriberCount": 367,
-          "subscriberCountText": "367",
-          "monthlyListeners": 367,
-          "monthlyListenersText": "367",
+          "subscriberCount": 368,
+          "subscriberCountText": "368",
+          "monthlyListeners": 368,
+          "monthlyListenersText": "368",
           "name": "Chaim Ghoori",
           "channelId": "UCpVWl-kIG3gxILLJKiztyeg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/Li8aRip4N3ikCrRu_jdJkLTLvUPMXZLfEokrFhczLG89k3a1vBs0lms-phVOV2hSnHpsBAVX3w=w842-h350-l90-rj-dcDXKKprIG",
